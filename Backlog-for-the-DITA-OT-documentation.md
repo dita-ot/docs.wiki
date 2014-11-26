@@ -12,9 +12,9 @@ From the original [Backlog](https://github.com/dita-ot/dita-ot/wiki/Backlog-for-
 
 During DITA Europe 2014, we discussed several ideas on how to improve the documentation, including:
 
-- [x] Fix subject scheme map (OT PR #1796)
+- [x] Fix subject scheme map ([PR #1796](https://github.com/dita-ot/dita-ot/pull/1796))
 - [x] Split the documentation into a dedicated subrepository to facilitate contributions by less technical users
-- [ ] Update build scripts to be independent of main `dita-ot` repo (Issue #3)
+- [x] Update build scripts to be independent of main `dita-ot` repo ([Issue #3](https://github.com/dita-ot/docs/issues/3))
 - [ ] Standardize terminology: "transtype" vs. "transform(ation) type", etc.
 - [ ] Discuss & agree on coding conventions for authoring
 - [ ] Apply new DITA 1.3 spec style guide to `docs` where relevant
