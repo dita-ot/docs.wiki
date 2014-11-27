@@ -24,6 +24,8 @@ During DITA Europe 2014, we discussed several ideas on how to improve the docume
 - [ ] Refactor filenames & folders for consistency
 - [ ] Merge & build on work-in-progress from Kris
 - [ ] Prune unreferenced topics & resources
+- [ ] Review links between various sources of project information 
+    _(READMEs, wikis & project website)_ & other DITA resources per [OT #1807](https://github.com/dita-ot/dita-ot/issues/1807)
 
 Ideas are listed above to serve as a basis for discussion. 
 
