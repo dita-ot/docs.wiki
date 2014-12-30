@@ -15,14 +15,14 @@ During DITA Europe 2014, we discussed several ideas on how to improve the docume
 - [x] Fix subject scheme map ([PR #1796](https://github.com/dita-ot/dita-ot/pull/1796))
 - [x] Split the documentation into a dedicated subrepository to facilitate contributions by less technical users
 - [x] Update build scripts to be independent of main `dita-ot` repo ([Issue #3](https://github.com/dita-ot/docs/issues/3))
+- [x] Discuss & agree on coding conventions for authoring _(120 character line length, IBM Style Guide)_
+- [x] Create oXygen project to store project settings like line wrapping, etc. ([Issue #14](https://github.com/dita-ot/docs/issues/14))
+- [x] Set up transformation scenarios in oXygen to simplify output generation
 - [ ] Standardize terminology: "transtype" vs. "transform(ation) type", etc.
-- [ ] Discuss & agree on coding conventions for authoring
 - [ ] Apply new DITA 1.3 spec style guide to `docs` where relevant
-- [ ] Create oXygen project to store project settings like line wrapping, etc.
-- [ ] Set up transformation scenarios in oXygen to simplify output generation
 - [ ] Implement Schematron rules to enforce rules we decide on
 - [ ] Refactor filenames & folders for consistency
-- [ ] Merge & build on work-in-progress from Kris
+- [ ] ~~Merge & build on work-in-progress from Kris~~
 - [ ] Prune unreferenced topics & resources
 - [ ] Review links between various sources of project information 
     _(READMEs, wikis & project website)_ & other DITA resources per [OT #1807](https://github.com/dita-ot/dita-ot/issues/1807)
