@@ -18,7 +18,7 @@ During DITA Europe 2014, we discussed several ideas on how to improve the docume
 - [x] Discuss & agree on coding conventions for authoring _(120 character line length, IBM Style Guide)_
 - [x] Create oXygen project to store project settings like line wrapping, etc. #[14][]
 - [x] Set up transformation scenarios in oXygen to simplify output generation
-- [ ] Prune unreferenced topics & resources #[15][]
+- [x] Prune unreferenced topics & resources #[15][]
 - [ ] Refactor filenames & folders for consistency _(use `.dita` extension, etc.)_
 - [ ] Standardize terminology: "transtype" vs. "transform(ation) type", etc.
 - [ ] Apply new DITA 1.3 spec style guide to `docs` where relevant
