@@ -19,8 +19,8 @@ During DITA Europe 2014, we discussed several ideas on how to improve the docume
 - [x] Create oXygen project to store project settings like line wrapping, etc. #[14][]
 - [x] Set up transformation scenarios in oXygen to simplify output generation
 - [x] Prune unreferenced topics & resources #[15][]
-- [ ] Refactor filenames & folders for consistency _(use `.dita` extension, etc.)_
-- [ ] Standardize terminology: "transtype" vs. "transform(ation) type", etc.
+- [x] Refactor filenames & folders for consistency _(use `.dita` extension, etc.)_
+- [x] Standardize terminology: "transtype" vs. "transform(ation) type"
 - [ ] Apply new DITA 1.3 spec style guide to `docs` where relevant
 - [ ] Implement Schematron rules to enforce rules we decide on
 - [ ] ~~Merge & build on work-in-progress from Kris~~
