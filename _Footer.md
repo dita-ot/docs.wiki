@@ -1,1 +1,1 @@
-View the latest toolkit docs at <www.dita-ot.org/dev/>
+View the latest toolkit docs at [www.dita-ot.org/dev/](http://www.dita-ot.org/dev/)
