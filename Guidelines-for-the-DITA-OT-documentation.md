@@ -31,6 +31,10 @@ Use `<codeph>` for Ant target names _(as in processing modules topics)_.
 
 Use `<codeph>`.
 
+### DITA-OT error messages
+
+Use `<msgnum>`.
+
 ## Style guidelines
 
 Use the _IBM Style Guide_.
