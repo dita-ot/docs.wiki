@@ -1,6 +1,6 @@
-This page provides instructions for setting up a local staging environment and building a copy of the [project website][1] for testing.
+This page provides instructions for setting up a local staging environment and building a copy of the [project website][1] for testing. 
 
-For additional information on the tools used to build the project website, see [dita-ot.org/colophon][2].
+For information on the tools that support the project website, see [dita-ot.org/colophon][2].
 
 ## Environment setup — clone repositories & build the toolkit
 
