@@ -4,21 +4,30 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 
 ## High-Level Process
 
-1. Finalize docs content
-2. Use Git Flow to finish release branch in `docs` repo:
-    * merge release branch back to `develop` & `master`
-    * tag `docs` repo
-3. Update `docsrc` submodule pointer in main repo
-4. Use Git Flow to finish release branch in main `dita-ot` repo:
-    * merge release branch back to `develop` & `master`
-    * tag `dita-ot` repo
-5. **Draft a new release** on https://github.com/dita-ot/docs/releases/new
+1. Finalize docs content.
+2. Use Git Flow to finish the release branch in the `docs` repo:
 
-> For complete _Release Notes_, see [www.dita-ot.org/2.2/release-notes/](http://www.dita-ot.org/2.2/release-notes/).
+        git flow release finish RELEASE
+
+   This performs the following steps automatically:
+
+    * merges the release branch back to `develop` & `master`
+    * tags the merge commit on the `master` branch
+
+3. Update the `docsrc` submodule pointer in the main `dita-ot` repo.
+4. Use Git Flow to finish the release branch in the main `dita-ot` repo:
+
+        git flow release finish RELEASE
+
+5. **Draft a new release** on https://github.com/dita-ot/dita-ot/releases/new
+
+    > For complete _Release Notes_, see [www.dita-ot.org/2.2/release-notes](http://www.dita-ot.org/2.2/release-notes/).
+
+6. Upload binary release packages: `dita-ot.*.tar.gz` & `dita-ot.*.zip`.
 
 ## Docs Release Process
 
-1. Update release notes based on list of resolved issues in release milestone
+1. Update _Release Notes_ based on the list of resolved issues in the release milestone.
 2. Increment (verify/update) version numbers in `key-definitions.ditamap`  
    (compare w/ version setting in dita-ot `build.gradle`):
     * `version` &
@@ -30,18 +39,7 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 
 4. Run `docs` build to generate messages & parameters topics, HTML & PDF output:
 
-        ant
+        gradle
 
-5. Run `site` build in docs repo, output to `dita-ot.github.io/dev`.
-
-## Project Website: `dita-ot.github.io` 
-
-1. Copy `dev` folder to `X.y` folder for new release version
-2. Increment version numbers in configuration file `_config.yml`
-    * {{site.release}} → 2.2
-    * {{site.version}} → 2.2.0
-3. Verify download links in `download.html` against GitHub tag/release URLs. 
-    For 2-digit (non-maintenance) release tags, change: 
-    {{site.version}} → {{site.release}}.
-4. Add link to previous maintenance release in `download.html`.
-5. Link to latest release in Documentation menu in `base.html`.
+5. Run `site.gradle` build in docs repo, output to `dita-ot.github.io/dev`.
+   _(For more information, see [building site output](https://github.com/dita-ot/dita-ot.github.io/wiki/Building-site-output) in the project website wiki.)_
