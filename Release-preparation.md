@@ -1,5 +1,3 @@
-# Release preparation for DITA-OT docs
-
 Checklist of steps to follow when preparing a new release of the DITA-OT documentation.
 
 ## High-Level Process
