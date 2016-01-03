@@ -1,5 +1,5 @@
 
-We use labels and release milestones on the GitHub issues tracker at [github.com/dita-ot/docs/issues][1] to manage DITA-OT documentation tasks. 
+We use labels and release milestones on the GitHub issues tracker at [dita-ot/docs/issues][1] to manage DITA-OT documentation tasks. 
 
 This allows us to organize issues by category, prioritize tasks and [filter][2] the list of items to show a certain subset.
 
@@ -14,6 +14,14 @@ Issues are assigned to a team member to indicate work in progress. When you begi
 ## Issue Label Legend
 
 Many of these labels are GitHub defaults, but some are specific to the DITA-OT `docs` repository.
+
+### backlog
+
+These issues are items that previously appeared on the “Backlog for the DITA OT documentation” wiki page in the parent `dita-ot` repository _(last edited there on May 12, 2013)_.
+
+The [[backlog]] page moved to the docs wiki on November 20, 2014.
+
+This page originally served as an internal ToDo list for the documentation team. Now that the documentation source files are tracked in a separate sub-repository, the remaining tasks from this list have been ported to [dita-ot/docs/issues][1] on GitHub, so we can keep track of them along with other issues.
 
 ### coverage
 
