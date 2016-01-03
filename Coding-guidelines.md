@@ -1,10 +1,10 @@
-Please follow these guidelines when contributing changes to the [DITA Open Toolkit documentation][1] source files.
+Please follow these guidelines when contributing changes to the [DITA Open Toolkit docs][1].
 
 ## Coding conventions
 
 * Use soft-tabs with a two space indent.
-* Keep lines fewer than 120 characters.
-  _(This prevents horizontal scrolling in GitHub edit & unified diff views.)_
+* Keep lines fewer than 120 characters.  
+    _(This prevents horizontal scrolling in GitHub edit & unified diff views.)_
 * Never leave trailing whitespace.
 * End each file with a blank newline.
 * Use UTF-8 encoding.
