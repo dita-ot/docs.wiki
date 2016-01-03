@@ -1,3 +1,16 @@
+Please follow these guidelines when contributing changes to the [DITA Open Toolkit documentation][1] source files.
+
+## Coding conventions
+
+* Use soft-tabs with a two space indent.
+* Keep lines fewer than 120 characters.
+  _(This prevents horizontal scrolling in GitHub edit & unified diff views.)_
+* Never leave trailing whitespace.
+* End each file with a blank newline.
+* Use UTF-8 encoding.
+
+**Note:** These preferences are defined in the oXygen project file, so if you use [oXygen][2] to edit the docs, the tool should do the right thing.
+
 ## Terminology
 The abbreviation for DITA Open Toolkit is _“DITA-OT”_, not DITA OT.
 
@@ -45,3 +58,5 @@ Use the _IBM Style Guide_.
 
 Do not index container topics.
 
+[1]:    http://www.dita-ot.org/dev/
+[2]:    http://www.oxygenxml.com/
