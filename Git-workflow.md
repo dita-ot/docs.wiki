@@ -1,3 +1,15 @@
+## Contents
+
+- [Learning Git — Tutorials & Tools](#learning-git-tutorials-tools)
+    - [Books](#books)
+    - [Tutorials](#tutorials)
+    - [Desktop Applications](#desktop-applications)
+- [Writing good commit messages](#writing-good-commit-messages)
+    - [Conventions](#conventions)
+- [Branching out and going with the flow](#branching-out-and-going-with-the-flow)
+
+<!-- end toc -->
+
 [![Git cartoon by xkcd – http://xkcd.com/1597/][image-1]][1]
 
 ## Learning Git — Tutorials & Tools
@@ -67,20 +79,20 @@ For more information, see [Contributing to Open Source on GitHub][14].
 <!-- PRs as conversation -->
 
 
-[1]:	http://xkcd.com/1597/
-[2]:	http://git-scm.com/book/en/v2
-[3]:	https://try.github.io/
-[4]:	https://www.atlassian.com/git/tutorials/syncing
-[5]:	https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
-[6]:	https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow
-[7]:	https://desktop.github.com/
-[8]:	https://www.sourcetreeapp.com/
-[9]:	https://www.dzombak.com/blog/2015/10/Writing-good-commit-messages.html
-[10]:	http://chris.beams.io/posts/git-commit/
-[11]:	http://xkcd.com/1296/
-[12]:	http://nvie.com/posts/a-successful-git-branching-model/
-[13]:	https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
-[14]:	https://guides.github.com/activities/contributing-to-open-source/
+[1]:    http://xkcd.com/1597/
+[2]:    http://git-scm.com/book/en/v2
+[3]:    https://try.github.io/
+[4]:    https://www.atlassian.com/git/tutorials/syncing
+[5]:    https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+[6]:    https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow
+[7]:    https://desktop.github.com/
+[8]:    https://www.sourcetreeapp.com/
+[9]:    https://www.dzombak.com/blog/2015/10/Writing-good-commit-messages.html
+[10]:   http://chris.beams.io/posts/git-commit/
+[11]:   http://xkcd.com/1296/
+[12]:   http://nvie.com/posts/a-successful-git-branching-model/
+[13]:   https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+[14]:   https://guides.github.com/activities/contributing-to-open-source/
 
-[image-1]:	http://imgs.xkcd.com/comics/git.png "If that doesn't fix it, git.txt contains the phone number of a friend of mine who understands git. Just wait through a few minutes of 'It's really pretty simple, just think of branches as...' and eventually you'll learn the commands that will fix everything."
-[image-2]:	http://imgs.xkcd.com/comics/git_commit.png "Git commit "
+[image-1]:  http://imgs.xkcd.com/comics/git.png "If that doesn't fix it, git.txt contains the phone number of a friend of mine who understands git. Just wait through a few minutes of 'It's really pretty simple, just think of branches as...' and eventually you'll learn the commands that will fix everything."
+[image-2]:  http://imgs.xkcd.com/comics/git_commit.png "Git commit "
