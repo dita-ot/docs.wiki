@@ -1,5 +1,40 @@
 [![Git cartoon by xkcd – http://xkcd.com/1597/][image-1]][1]
 
+## Learning Git — Tutorials & Tools
+
+There is a broad range of resources available online for learning Git and desktop applications that make it easy to work with Git without memorizing command-line syntax.
+
+### Books
+
+The [Pro Git][8] book was one of the first, yet it's been continually updated over the years and is still available to read for free.
+
+### Tutorials
+
+[Try Git][9] is a playful 15-minute online tutorial that gets you up & running quickly with an illustrated step-by-step guide that shows your how to use the basic Git commands on a sample project — all in your browser window.
+
+For more detail, Atlassian provides a series of tutorials on version control. These are particularly helpful:
+
+* [Syncing][10] — explains how Git's collaboration model differs from Subversion and introduces the commands used to synchronize changes between repositories and share branches with others
+* [Gitflow Workflow][11] — explains how branches are used in the Git Flow branching strategy as used in the DITA-OT project
+* [Forking Workfloow][12] — walks through the process of sharing changes between private local repositories and the “central” codebase on GitHub. 
+
+GitHub's own training staff provides a series of online courses, including:
+
+* [https://training.github.com/classes/][13]
+* [GitHub for Developers][14]
+
+    > GitHub for Developers is designed for command-line users who are new to Git and GitHub. This course will help you master the basics of both, from performing essential Git operations to dealing with merge conflicts in Pull Requests. 
+
+### Desktop Applications
+
+If you're still new to Git, or are not entirely comfortable with the command line, you may find it easier to use a desktop application to manage changes.
+
+[GitHub Desktop][15] is one of the simplest _(and prettiest)_ graphical interfaces for Git. This free client by the makers of GitHub visualizes file changes and allows you to view project history, compose commits, create branches, sync changes with remote repositories and send pull requests without having to use Git on the command line.
+
+Another highly recommended free client is [SourceTree][16] by Atlassian. It supports all of the basic Git operations like GitHub Desktop, but also provides access to more advanced Git features like interactive rebase and dialog-based support for the Git Flow branching strategy. Even many Git pros rely on SourceTree for convenient one-click access to operations that would require several steps on the command line.
+
+_(Both are available for free for both Mac OS X and Windows.)_
+
 ## Writing good commit messages
 
 We care about good commit messages. As the docs document the toolkit, our commit messages serve to document our changes to the docs.
@@ -26,7 +61,7 @@ For details on the rationale behind these conventions, see “[How to Write a Gi
 
 [![Git cartoon by xkcd – http://xkcd.com/1296/][image-2]][4]
 
-### Branching out and going with the flow
+## Branching out and going with the flow
 
 The DITA-OT project uses the [Git Flow][5] branching strategy. 
 
@@ -38,40 +73,6 @@ For more information, see [Contributing to Open Source on GitHub][7].
 
 <!-- PRs as conversation -->
 
-## Learning Git — Tutorials & Tools
-
-There is a broad range of resources available online for learning Git and desktop applications that make it easy to work with Git without memorizing command-line syntax.
-
-### Books
-
-The [Pro Git][8] book was one of the first, yet it's been continually updated over the years and is still available to read for free.
-
-### Tutorials
-
-[Try Git][9] is a playful 15-minute online tutorial that gets you up & running quickly with an illustrated step-by-step guide that shows your how to use the basic Git commands on a sample project — all in your browser window.
-
-For more detail, Atlassian provides a series of tutorials on version control. These are particularly helpful:
-
-* [Syncing][10] — explains how Git's collaboration model differs from Subversion and introduces the commands used to synchronize changes between repositories and share branches with others
-* [Gitflow Workflow][11] — explains how branches are used in the Git Flow branching strategy as used in the DITA-OT project
-* [Forking Workfloow][12] — walks through the process of sharing changes between private local repositories and the “central” codebase on GitHub. 
-
-GitHub's own training staff provides a series of online courses, including:
-
-* [https://training.github.com/classes/][13]
-* [GitHub for Developers][14]
-
-	> GitHub for Developers is designed for command-line users who are new to Git and GitHub. This course will help you master the basics of both, from performing essential Git operations to dealing with merge conflicts in Pull Requests. 
-
-### Desktop Applications
-
-If you're still new to Git, or are not entirely comfortable with the command line, you may find it easier to use a desktop application to manage changes.
-
-[GitHub Desktop][15] is one of the simplest _(and prettiest)_ graphical interfaces for Git. This free client by the makers of GitHub visualizes file changes and allows you to view project history, compose commits, create branches, sync changes with remote repositories and send pull requests without having to use Git on the command line.
-
-Another highly recommended free client is [SourceTree][16] by Atlassian. It supports all of the basic Git operations like GitHub Desktop, but also provides access to more advanced Git features like interactive rebase and dialog-based support for the Git Flow branching strategy. Even many Git pros rely on SourceTree for convenient one-click access to operations that would require several steps on the command line.
-
-_(Both are available for free for both Mac OS X and Windows.)_
 
 [1]:	http://xkcd.com/1597/
 [2]:	https://www.dzombak.com/blog/2015/10/Writing-good-commit-messages.html
