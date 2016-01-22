@@ -6,7 +6,7 @@
     - [Desktop Applications](#desktop-applications)
 - [Writing good commit messages](#writing-good-commit-messages)
     - [Conventions](#conventions)
-- [Branching out and going with the flow](#branching-out-and-going-with-the-flow)
+- [Working with branches: Git Flow](#working-with-branches-git-flow)
 
 <!-- end toc -->
 
@@ -66,7 +66,7 @@ For details on the rationale behind these conventions, see “[How to Write a Gi
 
 [![Git cartoon by xkcd – http://xkcd.com/1296/][image-2]][11]
 
-## Branching out and going with the flow
+## Working with branches: Git Flow
 
 The DITA-OT project uses the [Git Flow][12] branching strategy. 
 
