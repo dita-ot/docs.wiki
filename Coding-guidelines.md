@@ -28,7 +28,7 @@ DITA-OT output formats are called _“transformation types”_. Avoid abbreviati
 
 ### DITA-OT parameters
 
-Use `<paramname>` for the name of the parameter. 
+Use `<parmname>` for the name of the parameter. 
 
 Use `<option>` for the permissable values for the parameter.
 
