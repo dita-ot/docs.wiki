@@ -4,12 +4,12 @@
     - [Books](#books)
     - [Tutorials](#tutorials)
     - [Desktop Applications](#desktop-applications)
-- [Writing good commit messages](#writing-good-commit-messages)
-    - [Conventions](#conventions)
 - [Working with branches: Git Flow](#working-with-branches-git-flow)
 - [Best practices](#best-practices)
     - [Commit related changes ](#commit-related-changes)
     - [Commit often](#commit-often)
+    - [Writing good commit messages](#writing-good-commit-messages)
+        - [Conventions](#conventions)
 
 <!-- end toc -->
 
@@ -43,32 +43,6 @@ Another highly recommended free client is [SourceTree][8] by Atlassian. It suppo
 
 _(Both are available for free for both Mac OS X and Windows.)_
 
-## Writing good commit messages
-
-We care about good commit messages. As the docs document the toolkit, our commit messages serve to document our changes to the docs.
-
-Like the subject line of an email, the first line of your commit message should concisely explain the changes in the commit so anyone reviewing code later knows what to expect.
-
-> Commit messages are a valuable form of documentation, and they’re nearly as important as the actual code we write: future engineers on your project will refer to them as part of the debugging process to try to figure out what changed, when, and why. If you didn’t do a good job in writing a commit message, you’re making life much harder for the developers on your team, including yourself.
-
-— [Chris Dzombak][9]
-
-### Conventions
-
-We appreciate commit messages that stick to the following well-established conventions as outlined in the article below: 
-
-> 1. Separate subject from body with a blank line
-> 2. Limit the subject line to 50 characters
-> 3. Capitalize the subject line
-> 4. Do not end the subject line with a period
-> 5. Use the imperative mood in the subject line
-> 6. Wrap the body at 72 characters
-> 7. Use the body to explain what and why vs. how
-
-For details on the rationale behind these conventions, see “[How to Write a Git Commit Message][10].”
-
-[![Git cartoon by xkcd – http://xkcd.com/1296/][image-2]][11]
-
 ## Working with branches: Git Flow
 
 The DITA-OT project uses the [Git Flow][12] branching strategy. 
@@ -95,9 +69,33 @@ Committing often ensures your commits remain small and include only related chan
 
 If you work on epic changes in isolation and then submit a huge commit with all your changes at once, maintainers may find it difficult to understand the changes you're proposing, and they may conflict with changes made by others in the meantime.
 
+### Writing good commit messages
+
+We care about good commit messages. As the docs document the toolkit, our commit messages serve to document our changes to the docs.
+
+Like the subject line of an email, the first line of your commit message should concisely explain the changes in the commit so anyone reviewing code later knows what to expect.
+
+> Commit messages are a valuable form of documentation, and they’re nearly as important as the actual code we write: future engineers on your project will refer to them as part of the debugging process to try to figure out what changed, when, and why. If you didn’t do a good job in writing a commit message, you’re making life much harder for the developers on your team, including yourself.
+
+— [Chris Dzombak][9]
+
+#### Conventions
+
+We appreciate commit messages that stick to the following well-established conventions as outlined in the article below: 
+
+> 1. Separate subject from body with a blank line
+> 2. Limit the subject line to 50 characters
+> 3. Capitalize the subject line
+> 4. Do not end the subject line with a period
+> 5. Use the imperative mood in the subject line
+> 6. Wrap the body at 72 characters
+> 7. Use the body to explain what and why vs. how
+
+For details on the rationale behind these conventions, see “[How to Write a Git Commit Message][10].”
+
+[![Git cartoon by xkcd – http://xkcd.com/1296/][image-2]][11]
 
 <!-- PRs as conversation -->
-
 
 [1]:    http://xkcd.com/1597/
 [2]:    http://git-scm.com/book/en/v2
