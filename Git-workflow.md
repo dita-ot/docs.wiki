@@ -7,6 +7,9 @@
 - [Writing good commit messages](#writing-good-commit-messages)
     - [Conventions](#conventions)
 - [Working with branches: Git Flow](#working-with-branches-git-flow)
+- [Best practices](#best-practices)
+    - [Commit related changes ](#commit-related-changes)
+    - [Commit often](#commit-often)
 
 <!-- end toc -->
 
@@ -76,6 +79,23 @@ To send a pull request, create a feature branch in your fork with a name like `f
 
 For more information, see [Contributing to Open Source on GitHub][14].
 
+## Best practices
+
+### Commit related changes 
+
+A commit should be a wrapper for related changes, with a subject line that says what's inside. If you fix two different bugs, create two separate commits. 
+
+Small commits make it easier for others to understand the changes and roll them back if something doesn't work. This approach also helps to prevent conflicts, as smaller, more granular changes are less likely to cause trouble when merging your work back into the main development stream.
+
+Git's [staging area][15] allows you to select which files to commit — or even which lines in a file — so you can craft individual commits for each related change, even if you have made many other changes. 
+
+### Commit often
+
+Committing often ensures your commits remain small and include only related changes. This also help you to share your code more frequently with others and increases the chances of your changes being approved.
+
+If you work on epic changes in isolation and then submit a huge commit with all your changes at once, maintainers may find it difficult to understand the changes you're proposing, and they may conflict with changes made by others in the meantime.
+
+
 <!-- PRs as conversation -->
 
 
@@ -93,6 +113,7 @@ For more information, see [Contributing to Open Source on GitHub][14].
 [12]:   http://nvie.com/posts/a-successful-git-branching-model/
 [13]:   https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
 [14]:   https://guides.github.com/activities/contributing-to-open-source/
+[15]:   https://git-scm.com/about/staging-area
 
 [image-1]:  http://imgs.xkcd.com/comics/git.png "If that doesn't fix it, git.txt contains the phone number of a friend of mine who understands git. Just wait through a few minutes of 'It's really pretty simple, just think of branches as...' and eventually you'll learn the commands that will fix everything."
 [image-2]:  http://imgs.xkcd.com/comics/git_commit.png "Git commit "
