@@ -32,8 +32,8 @@ Welcome aboard and many thanks to Shane Taylor, who submitted 3 pull requests si
 
 ### OT project status updates (recent releases, upcoming plans)
 
-* DITA-OT 2.2.2 was released, with 2 main fixes per
-  <http://www.dita-ot.org/dev/release-notes/index.html>
+* DITA-OT 2.2.2 was released, with 2 main fixes:  
+  <http://www.dita-ot.org/dev/release-notes/>
   1. Shortdescs from bookmaps w/ BASIC chapter layout #2023
   2. Windows Ant bug #2172
 
