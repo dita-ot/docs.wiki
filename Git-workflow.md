@@ -31,7 +31,7 @@ For more detail, Atlassian provides a series of tutorials on version control. Th
 
 * [Syncing][4] — explains how Git’s collaboration model differs from Subversion and introduces the commands used to synchronize changes between repositories and share branches with others
 * [Gitflow Workflow][5] — explains how branches are used in the Git Flow branching strategy as used in the DITA-OT project
-* [Forking Workfloow][6] — walks through the process of sharing changes between private local repositories and the “central” codebase on GitHub. 
+* [Forking Workflow][6] — walks through the process of sharing changes between private local repositories and the “central” codebase on GitHub. 
 
 ### Desktop Applications
 
