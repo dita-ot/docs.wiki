@@ -11,7 +11,7 @@ Please follow these guidelines when contributing changes to the [DITA Open Toolk
 * Trim trailing white space on save.
 * End each file with a blank newline.
 
-**Note:** Most of these preferences are defined in the [oXygen][2] project file and an `.editorconfig` file , so if you use oXygen to edit the docs or a tool that supports the [EditorConfig][3] convention, your editor should do the right thing.
+**Note:** Most of these preferences are defined in the [oXygen][2] project file and an `.editorconfig` file, so if you use oXygen to edit the docs or a tool that supports the [EditorConfig][3] convention, your editor should do the right thing.
 
 ## Terminology
 The abbreviation for DITA Open Toolkit is _“DITA-OT”_, not DITA OT.
