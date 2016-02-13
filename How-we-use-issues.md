@@ -39,9 +39,9 @@ This label flags topics that may require updates to reflect changes in recent to
 
 These issues typically propose changes to the file structure, DITA markup or other aspects of the underlying project organization that may not be immediately visible to the reader but that would improve code quality, consistency, or align with recent best practices.
 
-### terminology
+### style & terminology
 
-Terminology issues flag topics where terms may need to be aligned for consistency.
+Style and terminology issues flag cases where writing style or terms may need to be aligned for consistency.
 
 [1]:	https://github.com/dita-ot/docs/issues
 [2]:	https://help.github.com/articles/using-search-to-filter-issues-and-pull-requests/
