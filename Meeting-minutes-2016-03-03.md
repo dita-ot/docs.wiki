@@ -1,37 +1,41 @@
-# DITA-OT Docs Call — March 03, 2016
+## DITA-OT Docs Call — March 03, 2016
 
 ### Contents
 
-- [DITA-OT Docs Call — February 04, 2016](#ditaot-docs-call-february-04-2016)
+- [DITA-OT Docs Call — March 03, 2016](#ditaot-docs-call-march-03-2016)
     - [Attendance](#attendance)
     - [New contributors](#new-contributors)
-    - [OT project status updates (recent releases, upcoming plans)](#ot-project-status-updates-recent-releases-upcoming-plans)
-    - [New issues & pull requests since last call](#new-issues-pull-requests-since-last-call)
-    - [Fixed issues & pull requests since last call](#fixed-issues-pull-requests-since-last-call)
+    - [OT project status updates ](#ot-project-status-updates)
+    - [New issues since last call](#new-issues-since-last-call)
+    - [Fixed issues since last call](#fixed-issues-since-last-call)
     - [Backlog review ](#backlog-review)
-    - [Issue prioritization _(focus areas for next few weeks)_](#issue-prioritization-focus-areas-for-next-few-weeks)
-    - [Other topics _(questions, suggestions, discussion)_](#other-topics-questions-suggestions-discussion)
+    - [Issue prioritization ](#issue-prioritization)
+    - [Other topics ](#other-topics)
 
 <!-- end toc -->
 
 
 ### Attendance
 
+* Kris
+* Nick
 * Roger
 
 ### New contributors
 
 As of this call, we have 9 contributors _(no one new since last month)_.
 
-### OT project status updates _(recent releases, upcoming plans)_
+### OT project status updates 
 
+_(recent releases, upcoming plans)_
 
+* 2.2.3 maintenance release in preparation, expect to release next week
 
-### New issues & pull requests since last call
+### New issues since last call
 
 This was the most active month to date, with a total of [23 new issues & pull requests](https://github.com/dita-ot/docs/issues?utf8=%E2%9C%93&q=created%3A2016-02-05..2016-03-03) created.
 
-### Fixed issues & pull requests since last call
+### Fixed issues since last call
 
 A total of [14 issues & pull requests](https://github.com/dita-ot/docs/issues?utf8=%E2%9C%93&q=closed%3A2016-02-05..2016-03-03) were closed.
 
@@ -42,14 +46,20 @@ Of those, [8 were pull requests](https://github.com/dita-ot/docs/issues?utf8=%E2
 Currently 29 Open Issues, 34 Closed:  
 <https://github.com/dita-ot/docs/issues>
 
-Kris's latest pull request [85](https://github.com/dita-ot/docs/pull/62) with updates to plug-in topics & extension point descriptions is currently open pending review.
+Kris's latest pull request #[85](https://github.com/dita-ot/docs/pull/62) with updates to plug-in topics & extension point descriptions is currently open pending review.
 
-### Issue prioritization _(focus areas for next few weeks)_
+Kris says the content is basically ready for review, 2 things left that will need more refining, but may be best merged & refined later on `develop` branch. Roger will review early next week.
+
+### Issue prioritization 
+
+_(focus areas for next few weeks)_
 
 * Extend migration topics with additional info  
   _(to be highlighted in Robert's DITA NA presentation)_
 
-### Other topics _(questions, suggestions, discussion)_
+### Other topics 
+
+_(questions, suggestions, discussion)_
 
 * Top-level structure reorganization proposals
   _(consider abandoning User Guide / Dev Guide separation for task structure)_
@@ -57,10 +67,4 @@ Kris's latest pull request [85](https://github.com/dita-ot/docs/pull/62) with up
     + Publishing
     + Extending
 
----
-
-https://github.com/dita-ot/docs/wiki/Meeting-minutes-2016-03-03
-
----
-
-Created 2016-03-03 15:18 
+    _to be discussed further in subsequent weeks/calls…_
