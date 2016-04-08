@@ -94,10 +94,10 @@ Kris reported on the DITA-NA conference:
   [“Jetpack”](https://github.com/dita-ot/dita-ot/issues/2291) is the new buzzword!
 * When Robert asked what OT versions people are on, many answered 1.4, 1.5, etc.
 * Several requests for a central OT plug-in list on <http://www.dita-ot.org>.
-  If not an “official” plug-in registry or package manager, at least a basic list of available plug-ins
-  _(list by name, maintainer, date of last update, usage notes, issues, etc.)_
-  Consider linking to plug-ins list from menu of <http://www.dita-ot.org>.
-  To be discussed further in next OT contributor call…
+  If not an “official” plug-in registry or package manager, at least a basic list of available plug-ins  
+  _(list by name, maintainer, date of last update, usage notes, issues, etc.)_  
+  Consider linking to plug-ins list from menu of <http://www.dita-ot.org>.  
+  To be discussed further in next OT contributor call…  
 
 Discussion ensues around the idea of revision flagging to highlight unreleased changes in the [**Development** docs](http://www.dita-ot.org/dev/) on the project website.
 
