@@ -35,6 +35,18 @@ Issues are marked `help wanted` to indicate areas where contributions would be p
 
 This label flags topics that may require updates to reflect changes in recent toolkit versions.
 
+### process
+
+The `process` label flags issues that are related to the documentation build process, such as changes to build files, continuous integration (CI) routines, generated topics or other aspects of the build infrastructure.
+
+### ready for review
+
+The `ready for review` label is assigned to pull requests that are considered complete and ready for comments and feedback.
+
+### ready for merge
+
+The `ready for merge` label is assigned to a pull request to indicate that anyone with merge rights can merge it immediately. 
+
 ### refactoring
 
 These issues typically propose changes to the file structure, DITA markup or other aspects of the underlying project organization that may not be immediately visible to the reader but that would improve code quality, consistency, or align with recent best practices.
