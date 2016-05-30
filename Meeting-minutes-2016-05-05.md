@@ -8,7 +8,6 @@
 - [Fixed issues since last call](#fixed-issues-since-last-call)
 - [Backlog review ](#backlog-review)
 - [Issue prioritization ](#issue-prioritization)
-- [Other topics ](#other-topics)
 
 <!-- end toc -->
 
