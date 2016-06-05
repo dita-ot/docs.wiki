@@ -19,9 +19,9 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 
 5. **Draft a new release** on https://github.com/dita-ot/dita-ot/releases/new
 
-    > For complete _Release Notes_, see [www.dita-ot.org/2.2/release-notes](http://www.dita-ot.org/2.2/release-notes/).
+    > For complete _Release Notes_, see [www.dita-ot.org/2.3/release-notes](http://www.dita-ot.org/2.3/release-notes/).
 
-6. Upload binary release packages: `dita-ot.*.tar.gz` & `dita-ot.*.zip`.
+6. Upload binary release package: `dita-ot.*.zip`.
 
 ## Docs Release Process
 
@@ -33,7 +33,7 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 3. Update list of contributors for target release based on `git-extras` output from `dita-ot` repo:
    <!-- https://github.com/tj/git-extras/blob/master/Commands.md#git-summary -->
 
-        git summary 2.1..
+        git summary 2.2..
 
 4. Run `docs` build to generate messages & parameters topics, HTML & PDF output:
 
