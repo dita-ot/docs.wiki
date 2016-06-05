@@ -55,7 +55,7 @@ The remainder was mostly changes for long-running issues that were completed for
 
 ### Discussion
 
-Roger points out that George's changes for #[96][] would allow us to visually distinguish generated topics in site output. Kris likes the idea, need to consider alternative presentation, perhaps dimming topic titles or prefixing via CSS `::before` or `::after` pseuedo elements.
+Roger points out that George's changes for #[96][] would allow us to visually distinguish generated topics in site output. Kris likes the idea, need to consider alternative presentation, perhaps dimming topic titles or prefixing via CSS `::before` or `::after` pseudo-elements.
 
 Kris points out that the new **Edit** links in the `dev` docs are easy to miss and that we may want to alter presentation to make them more discoverable. Initially implemented as textual links to **Edit this page** for testing purposes, the links were later reduced to a pencil icon that is easy to overlook. We may want to publicize this new feature more widely.
 
