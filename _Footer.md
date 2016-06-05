@@ -1,1 +1,1 @@
-View the latest _DITA Open Toolkit_ docs at [www.dita-ot.org](http://www.dita-ot.org/dev/).
+View the latest _DITA Open Toolkit_ docs at [www.dita-ot.org/dev](http://www.dita-ot.org/dev/).
