@@ -35,6 +35,10 @@ Issues are marked `help wanted` to indicate areas where contributions would be p
 
 This label flags topics that may require updates to reflect changes in recent toolkit versions.
 
+### P1, P2, P3
+
+Priority labels that reflect the relative priority of each issue. Typically assigned during backlog review & issue prioritization sessions in docs calls.
+
 ### process
 
 The `process` label flags issues that are related to the documentation build process, such as changes to build files, continuous integration (CI) routines, generated topics or other aspects of the build infrastructure.
@@ -54,6 +58,10 @@ These issues typically propose changes to the file structure, DITA markup or oth
 ### style & terminology
 
 Style and terminology issues flag cases where writing style or terms may need to be aligned for consistency.
+
+### S, M, L
+
+Estimated effort labels that reflect the amount of work that may be required for each issue (_small_, _medium_, _large_). Typically assigned during backlog review & issue prioritization sessions in docs calls.
 
 [1]:	https://github.com/dita-ot/docs/issues
 [2]:	https://help.github.com/articles/using-search-to-filter-issues-and-pull-requests/
