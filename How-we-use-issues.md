@@ -21,7 +21,7 @@ These issues are items that previously appeared on the “Backlog for the DITA O
 
 The [[backlog]] page moved to the docs wiki on November 20, 2014.
 
-This page originally served as an internal ToDo list for the documentation team. Now that the documentation source files are tracked in a separate sub-repository, the remaining tasks from this list have been ported to [dita-ot/docs/issues][1] on GitHub, so we can keep track of them along with other issues.
+This page originally served as an internal ToDo list for the documentation team. Now that the documentation source files are tracked in a separate submodule, the remaining tasks from this list have been ported to [dita-ot/docs/issues][1] on GitHub, so we can keep track of them along with other issues.
 
 ### coverage
 
@@ -34,10 +34,6 @@ Issues are marked `help wanted` to indicate areas where contributions would be p
 ### outdated content
 
 This label flags topics that may require updates to reflect changes in recent toolkit versions.
-
-### P1, P2, P3
-
-Priority labels that reflect the relative priority of each issue. Typically assigned during backlog review & issue prioritization sessions in docs calls.
 
 ### process
 
@@ -58,10 +54,6 @@ These issues typically propose changes to the file structure, DITA markup or oth
 ### style & terminology
 
 Style and terminology issues flag cases where writing style or terms may need to be aligned for consistency.
-
-### S, M, L
-
-Estimated effort labels that reflect the amount of work that may be required for each issue (_small_, _medium_, _large_). Typically assigned during backlog review & issue prioritization sessions in docs calls.
 
 [1]:	https://github.com/dita-ot/docs/issues
 [2]:	https://help.github.com/articles/using-search-to-filter-issues-and-pull-requests/
