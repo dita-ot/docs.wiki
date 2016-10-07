@@ -64,7 +64,7 @@ In addition to the open issues on the board, one of the focus areas for the next
 
 Leigh has been aggregating information related to the plug-in migration process in preparation for the new edition of her book, which is already at the publishers and tentatively scheduled for release at DITA-OT Day. While migration is not the primary focus of the book, some of this information may prove useful for the documentation.
 
-- [ ] Roger will create a new docs issue to update the info on Leigh's book
+- [x] Roger will create a new docs issue to [update the info on Leigh's book][108] (#[108][])
 
 #### FAQ
 
@@ -121,3 +121,4 @@ Created 2016-10-06 15:03
 [105]: https://github.com/dita-ot/docs/issues/105
 [106]: https://github.com/dita-ot/docs/issues/106
 [107]: https://github.com/dita-ot/docs/issues/107
+[108]: https://github.com/dita-ot/docs/issues/108
