@@ -1,15 +1,16 @@
 ## Contents
 
-- [Learning Git — Tutorials & Tools](#learning-git-tutorials-tools)
+* [Learning Git — Tutorials & Tools](#learning-git-tutorials-tools)
     - [Books](#books)
     - [Tutorials](#tutorials)
     - [Desktop Applications](#desktop-applications)
-- [Working with branches: Git Flow](#working-with-branches-git-flow)
-- [Best practices](#best-practices)
-    - [Commit related changes ](#commit-related-changes)
+* [Working with branches: Git Flow](#working-with-branches-git-flow)
+* [Best practices](#best-practices)
+    - [Test before committing](#test-before-committing)
+    - [Commit related changes](#commit-related-changes)
     - [Commit often](#commit-often)
     - [Writing good commit messages](#writing-good-commit-messages)
-        - [Conventions](#conventions)
+        + [Conventions](#conventions)
 
 <!-- end toc -->
 
@@ -31,7 +32,7 @@ For more detail, Atlassian provides a series of tutorials on version control. Th
 
 * [Syncing][4] — explains how Git’s collaboration model differs from Subversion and introduces the commands used to synchronize changes between repositories and share branches with others
 * [Gitflow Workflow][5] — explains how branches are used in the Git Flow branching strategy as used in the DITA-OT project
-* [Forking Workflow][6] — walks through the process of sharing changes between private local repositories and the “central” codebase on GitHub. 
+* [Forking Workflow][6] — walks through the process of sharing changes between private local repositories and the “central” codebase on GitHub.
 
 ### Desktop Applications
 
@@ -45,23 +46,29 @@ _(Both are available for free for both Mac OS X and Windows.)_
 
 ## Working with branches: Git Flow
 
-The DITA-OT project uses the [Git Flow][9] branching strategy. 
+The DITA-OT project uses the [Git Flow][9] branching strategy.
 
 In this model, change requests are tracked in feature branches that are created by branching off of the main development baseline in the `develop` branch. This makes it easier to keep track of related changes and merge them back into the development stream later. To find out more about how this works, see the [Gitflow Workflow][10] tutorial.
 
-To send a pull request, create a feature branch in your fork with a name like `feature/my-changes`, make your changes on that branch in your fork and issue the pull request from there. 
+To send a pull request, create a feature branch in your fork with a name like `feature/my-changes`, make your changes on that branch in your fork and issue the pull request from there.
 
 For more information, see [Contributing to Open Source on GitHub][11].
 
 ## Best practices
 
+Follow these guidelines to ensure your contribution meets our expectations and increase the chances that your changes will be included.
+
+### Test before committing
+
+Before committing, run the docs `ant` build to ensure your changes build without errors.
+
 ### Commit related changes
 
-A commit should be a wrapper for related changes, with a subject line that says what’s inside. If you fix two different bugs, create two separate commits. 
+A commit should be a wrapper for related changes, with a subject line that says what’s inside. If you fix two different bugs, create two separate commits.
 
 Small commits make it easier for others to understand the changes and roll them back if something doesn’t work. This approach also helps to prevent conflicts, as smaller, more granular changes are less likely to cause trouble when merging your work back into the main development stream.
 
-Git’s [staging area][12] allows you to select which files to commit — or even which lines in a file — so you can craft individual commits for each related change, even if you have made many other changes. 
+Git’s [staging area][12] allows you to select which files to commit — or even which lines in a file — so you can craft individual commits for each related change, even if you have made many other changes.
 
 ### Commit often
 
@@ -81,7 +88,7 @@ Like the subject line of an email, the first line of your commit message should 
 
 #### Conventions
 
-We appreciate commit messages that stick to the following well-established conventions as outlined in the article below: 
+We appreciate commit messages that stick to the following well-established conventions as outlined in the article below:
 
 > 1. Separate subject from body with a blank line
 > 2. Limit the subject line to 50 characters
@@ -97,21 +104,21 @@ For details on the rationale behind these conventions, see “[How to Write a Gi
 
 <!-- PRs as conversation -->
 
-[1]:	http://xkcd.com/1597/
-[2]:	http://git-scm.com/book/en/v2
-[3]:	https://try.github.io/
-[4]:	https://www.atlassian.com/git/tutorials/syncing
-[5]:	https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
-[6]:	https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow
-[7]:	https://desktop.github.com/
-[8]:	https://www.sourcetreeapp.com/
-[9]:	http://nvie.com/posts/a-successful-git-branching-model/
-[10]:	https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
-[11]:	https://guides.github.com/activities/contributing-to-open-source/
-[12]:	https://git-scm.com/about/staging-area
-[13]:	https://www.dzombak.com/blog/2015/10/Writing-good-commit-messages.html
-[14]:	http://chris.beams.io/posts/git-commit/
-[15]:	http://xkcd.com/1296/
+[1]:    http://xkcd.com/1597/
+[2]:    http://git-scm.com/book/en/v2
+[3]:    https://try.github.io/
+[4]:    https://www.atlassian.com/git/tutorials/syncing
+[5]:    https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+[6]:    https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow
+[7]:    https://desktop.github.com/
+[8]:    https://www.sourcetreeapp.com/
+[9]:    http://nvie.com/posts/a-successful-git-branching-model/
+[10]:   https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+[11]:   https://guides.github.com/activities/contributing-to-open-source/
+[12]:   https://git-scm.com/about/staging-area
+[13]:   https://www.dzombak.com/blog/2015/10/Writing-good-commit-messages.html
+[14]:   http://chris.beams.io/posts/git-commit/
+[15]:   http://xkcd.com/1296/
 
-[image-1]:	http://imgs.xkcd.com/comics/git.png "If that doesn’t fix it, git.txt contains the phone number of a friend of mine who understands git. Just wait through a few minutes of ‘It’s really pretty simple, just think of branches as...’ and eventually you’ll learn the commands that will fix everything."
-[image-2]:	http://imgs.xkcd.com/comics/git_commit.png "Git commit"
+[image-1]:  http://imgs.xkcd.com/comics/git.png "If that doesn’t fix it, git.txt contains the phone number of a friend of mine who understands git. Just wait through a few minutes of ‘It’s really pretty simple, just think of branches as...’ and eventually you’ll learn the commands that will fix everything."
+[image-2]:  http://imgs.xkcd.com/comics/git_commit.png "Git commit"
