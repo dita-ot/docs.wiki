@@ -27,7 +27,7 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 
 1. Update _Release Notes_ based on the list of resolved issues in the release milestone.
 2. Increment (verify/update) version numbers in `key-definitions.ditamap`  
-   (compare w/ [version](https://github.com/dita-ot/dita-ot/blob/develop/build.gradle#L5) setting in dita-ot `build.gradle`):
+   (compare w/ [version](https://github.com/dita-ot/dita-ot/blob/develop/build.gradle#L12) setting in dita-ot `build.gradle`):
     * `version` &
     * `release` keys 
 3. Update list of contributors for target release based on `git-extras` output from `dita-ot` repo:
