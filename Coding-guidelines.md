@@ -30,13 +30,16 @@ DITA-OT output formats are called _“transformation types”_. Avoid abbreviati
 
 ### DITA-OT parameters
 
-Use `<parmname>` for the name of the parameter (and for DITA-OT extension points).
+* Use `<parmname>` for the name of the parameter (and for DITA-OT extension points).
+* Use `<option>` for the permissible values for the parameter.
+* Use `<option>` for transformation types (output formats), as these are options passed to the `transtype`/`--format` parameter.
 
-Use `<option>` for the permissible values for the parameter.
+For example: 
 
-### Transformation types (output formats)
-
-Use `<option>` for transformation types, as these are options passed to the `transtype` parameter.
+```xml
+<cmdname>dita</cmdname> <parmname>--input</parmname>=<filepath>sequence.ditamap</filepath> \
+                        <parmname>--format</parmname>=<option>html5</option>
+```
 
 ### Ant targets
 
