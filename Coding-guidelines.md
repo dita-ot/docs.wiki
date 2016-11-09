@@ -32,7 +32,7 @@ DITA-OT output formats are called _“transformation types”_. Avoid abbreviati
 
 Use `<parmname>` for the name of the parameter (and for DITA-OT extension points).
 
-Use `<option>` for the permissable values for the parameter.
+Use `<option>` for the permissible values for the parameter.
 
 ### Transformation types (output formats)
 
