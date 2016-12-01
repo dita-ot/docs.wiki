@@ -1,3 +1,5 @@
+This was an unofficial meeting with people interested in DITA-OT documentation that we held over lunch at the DITA Europe conference in Munich.
+
 Participants
 ==
 
