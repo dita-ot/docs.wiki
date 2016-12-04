@@ -95,6 +95,8 @@ Our [GitHub Projects](https://github.com/dita-ot/docs/projects?sort=name) boards
 
 Kris returns to the idea of an e-mail list for OT docs contributors as discussed during our [first docs call](https://github.com/dita-ot/docs/wiki/Meeting-minutes-2016-01-07) in January.
 
+> Kris wants to make it easy for DITA-OT docs contributors to easily brainstorm and exchange ideas about how to improve the documentation. If we are going to move forward with plans for indexing, taxonomy, and a new navigational structure, we need to toss a lot of ideas around and build consensus. A e-mail list would ensure that all our messages are archived, searchable, and that people are notified of activity. If there are ways to do this in Git and Slack, please educate me! An e-mail list that anyone could join also would be a good entry point.
+
 Roger reiterates his firmly-held belief that communication in open-source projects should happen in public alongside the code whenever possible to provide context for discussion, minimize redundancy and allow anyone to participate, including members of the core OT team (not just current docs contributors). As described in January:
 
 > Roger would prefer to use GitHub issues and wiki pages wherever possible to ensure project communication is publicly available and visible to others who join the project later. 
