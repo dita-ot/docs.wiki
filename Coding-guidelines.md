@@ -18,7 +18,7 @@ The abbreviation for DITA Open Toolkit is _“DITA-OT”_, not DITA OT.
 
 The options for the DITA-OT transformations are called _“parameters”_, not properties or arguments.
 
-In earlier toolkit releases, the full distribution package was called the _“full-easy-install package”_. Recent toolkit releases provide a single distribution package, with a `.tar.gz` compressed version for UNIX-based operating systems and a `.zip` package for Windows.
+In earlier toolkit releases, the full distribution package was called the _“full-easy-install package”_. Recent toolkit releases provide a single distribution package, with a `.zip` compressed version for both UNIX-based operating systems and Windows.
 
 > Download the distribution package for your operating system from the project website at www.dita-ot.org.
 
