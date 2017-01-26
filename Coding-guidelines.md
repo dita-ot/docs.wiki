@@ -34,12 +34,18 @@ DITA-OT output formats are called _“transformation types”_. Avoid abbreviati
 * Use `<option>` for the permissible values for the parameter.
 * Use `<option>` for transformation types (output formats), as these are options passed to the `transtype`/`--format` parameter.
 
-For example: 
+For example:
 
 ```xml
 <cmdname>dita</cmdname> <parmname>--input</parmname>=<filepath>sequence.ditamap</filepath> \
                         <parmname>--format</parmname>=<option>html5</option>
 ```
+
+### Plug-ins
+
+Use `<codeph>` or `<filepath>` for plug-in names. Rendering of both tags is currently identical in the distribution documentation output formats.
+
+(Use `<filepath>` in cases where the plug-in _folder_ is meant.)
 
 ### Ant targets
 
