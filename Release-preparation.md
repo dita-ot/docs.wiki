@@ -41,3 +41,7 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 
 5. Run `site.gradle` build in docs repo, output to `dita-ot.github.io/dev`.
    _(For more information, see [building site output](https://github.com/dita-ot/dita-ot.github.io/wiki/Building-site-output) in the project website wiki.)_
+
+## Post-Release Tasks
+
+1. Update [`.travis.yml`](https://github.com/dita-ot/docs/blob/develop/.travis.yml) to use the new DITA-OT version for CI builds.
