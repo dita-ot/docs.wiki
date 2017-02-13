@@ -84,15 +84,23 @@ Kris suggests we should plan to focus on indexing or top-level structure for the
 
 Indexing work is less visible, might be better suited to an iterative process than top-level reorg, which will be immediately apparent (and thus perhaps best isolated on a separate branch).
 
+(Need to keep release milestones in mind, targeting May release and November.)
+
 - [x] Shane will prepare a spreadsheet with current topics to use as an indexing worksheet:  
     https://docs.google.com/spreadsheets/d/1SyvjMTIIOu7ICoA16FwX758QnvmWF3nN2K0XP5VNvaw/
 
-Kris hopes to find the time to begin reviewing & contributing to the spreadsheet
+Kris hopes to find the time to begin reviewing & contributing to the spreadsheet.
 
-Need to keep release milestones in mind, target May release and November.
+##### Taxonomy Tools
+
+The UK Government Digital Service recently published an article on [Using data science to build a taxonomy for GOV.UK](https://gdsdata.blog.gov.uk/2017/01/12/using-data-science-to-build-a-taxonomy-for-gov-uk/), which provides insight into how they approach the task of taxonomy creation for a large body of content.
+
+They have open-sourced the tools they use, and we might be able to adapt their approach for gathering a list of potential index terms for the DITA-OT docs: <https://github.com/alphagov/govuk-lda-tagger>.
+
+
+#### Reorg
 
 Top-level customization node currently contains subsections for PDF & HTML, but some topics in PDF section actually apply to _all_ types of customization. Split these out into a section on customizations in general, leaving only specifics in PDF & HTML sections.
-
 
 ---
 
