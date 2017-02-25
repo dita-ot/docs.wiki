@@ -19,7 +19,7 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 
 5. **Draft a new release** on https://github.com/dita-ot/dita-ot/releases/new
 
-    > For complete _Release Notes_, see [www.dita-ot.org/2.3/release-notes](http://www.dita-ot.org/2.3/release-notes/).
+    > For complete _Release Notes_, see [www.dita-ot.org/2.3/release-notes][1].
 
 6. Upload binary release package: `dita-ot.*.zip`.
 
@@ -27,21 +27,29 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 
 1. Update _Release Notes_ based on the list of resolved issues in the release milestone.
 2. Increment (verify/update) version numbers in `key-definitions.ditamap`  
-   (compare w/ [version](https://github.com/dita-ot/dita-ot/blob/develop/build.gradle#L12) setting in dita-ot `build.gradle`):
+   (compare w/ [version][2] setting in dita-ot `build.gradle`):
     * `version` &
     * `release` keys 
-3. Update list of contributors for target release based on `git-extras` output from `dita-ot` repo:
+3. Update the list of contributors for the target release based on `git-extras` output from `dita-ot` repo:
    <!-- https://github.com/tj/git-extras/blob/master/Commands.md#git-summary -->
 
         git summary 2.2..
 
-4. Run `docs` build to generate messages & parameters topics, HTML & PDF output:
+4. Run the `docs` build via the Gradle wrapper to generate/update the messages & parameters topics, HTML & PDF output:
 
-        gradle
+        ./gradlew
 
-5. Run `site.gradle` build in docs repo, output to `dita-ot.github.io/dev`.
-   _(For more information, see [building site output](https://github.com/dita-ot/dita-ot.github.io/wiki/Building-site-output) in the project website wiki.)_
+5. Run the `site.gradle` build in the docs repo, output to `dita-ot.github.io/dev`.
+   _(For more information, see [building site output][3] in the project website wiki.)_
 
 ## Post-Release Tasks
 
-1. Update [`.travis.yml`](https://github.com/dita-ot/docs/blob/develop/.travis.yml) to use the new DITA-OT version for CI builds.
+1. Update [`.travis.yml`][4] to use the new DITA-OT version for CI builds.
+2. Update [Wikipedia page][5] with latest release info _(at least for major releases)_
+
+
+[1]: http://www.dita-ot.org/2.3/release-notes/
+[2]: https://github.com/dita-ot/dita-ot/blob/develop/build.gradle#L12
+[3]: https://github.com/dita-ot/dita-ot.github.io/wiki/Building-site-output
+[4]: https://github.com/dita-ot/docs/blob/develop/.travis.yml
+[5]: https://en.wikipedia.org/wiki/DITA_Open_Toolkit
