@@ -22,12 +22,13 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
     > For complete _Release Notes_, see [www.dita-ot.org/2.3/release-notes][1].
 
 6. Upload binary release package: `dita-ot.*.zip`.
+7. Update project website (see [Release preparation][2] in the project website wiki).
 
 ## Docs Release Process
 
 1. Update _Release Notes_ based on the list of resolved issues in the release milestone.
 2. Increment (verify/update) version numbers in `key-definitions.ditamap`  
-   (compare w/ [version][2] setting in dita-ot `build.gradle`):
+   (compare w/ [version][3] setting in dita-ot `build.gradle`):
     * `version` &
     * `release` keys 
 3. Update the list of contributors for the target release based on `git-extras` output from `dita-ot` repo:
@@ -40,16 +41,17 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
         ./gradlew
 
 5. Run the `site.gradle` build in the docs repo, output to `dita-ot.github.io/dev`.
-   _(For more information, see [building site output][3] in the project website wiki.)_
+   _(For more information, see [building site output][4] in the project website wiki.)_
 
 ## Post-Release Tasks
 
-1. Update [`.travis.yml`][4] to use the new DITA-OT version for CI builds.
-2. Update [Wikipedia page][5] with latest release info _(at least for major releases)_
+1. Update [`.travis.yml`][5] to use the new DITA-OT version for CI builds.
+2. Update [Wikipedia page][6] with latest release info _(at least for major releases)_
 
 
 [1]: http://www.dita-ot.org/2.3/release-notes/
-[2]: https://github.com/dita-ot/dita-ot/blob/develop/build.gradle#L12
-[3]: https://github.com/dita-ot/dita-ot.github.io/wiki/Building-site-output
-[4]: https://github.com/dita-ot/docs/blob/develop/.travis.yml
-[5]: https://en.wikipedia.org/wiki/DITA_Open_Toolkit
+[2]: https://github.com/dita-ot/dita-ot.github.io/wiki/Release-preparation
+[3]: https://github.com/dita-ot/dita-ot/blob/develop/build.gradle#L12
+[4]: https://github.com/dita-ot/dita-ot.github.io/wiki/Building-site-output
+[5]: https://github.com/dita-ot/docs/blob/develop/.travis.yml
+[6]: https://en.wikipedia.org/wiki/DITA_Open_Toolkit
