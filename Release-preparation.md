@@ -19,7 +19,9 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 
 5. Edit release on https://github.com/dita-ot/dita-ot/releases
 
-    > For complete _Release Notes_, see [www.dita-ot.org/2.3/release-notes][1].
+    ```
+    For complete _Release Notes_, see [www.dita-ot.org/<rel>/release-notes](http://www.dita-ot.org/<rel>/release-notes/).
+    ```
 
 7. Update project website (see [Release preparation][2] in the project website wiki).
 8. Publish to artifacts to [Sonatype][8]
