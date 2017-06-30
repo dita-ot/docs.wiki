@@ -17,12 +17,12 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 
         git flow release finish RELEASE
 
-5. **Draft a new release** on https://github.com/dita-ot/dita-ot/releases/new
+5. Edit release on https://github.com/dita-ot/dita-ot/releases
 
     > For complete _Release Notes_, see [www.dita-ot.org/2.3/release-notes][1].
 
-6. Upload binary release package: `dita-ot.*.zip`.
 7. Update project website (see [Release preparation][2] in the project website wiki).
+8. Publish to artifacts to [Sonatype][8]
 
 ## Docs Release Process
 
@@ -49,7 +49,6 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 2. Remove remote release branch.
 3. Update [`.travis.yml`][6] to use the new DITA-OT version for CI builds.
 4. Update [Wikipedia page][7] with latest release info _(at least for major releases)_
-5. Publish to artifacts to [Sonatype][8]
 
 [1]: http://www.dita-ot.org/2.3/release-notes/
 [2]: https://github.com/dita-ot/dita-ot.github.io/wiki/Release-preparation
