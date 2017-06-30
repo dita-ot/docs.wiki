@@ -49,7 +49,7 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 2. Remove remote release branch.
 3. Update [`.travis.yml`][6] to use the new DITA-OT version for CI builds.
 4. Update [Wikipedia page][7] with latest release info _(at least for major releases)_
-
+5. Publish to artifacts to [Sonatype][8]
 
 [1]: http://www.dita-ot.org/2.3/release-notes/
 [2]: https://github.com/dita-ot/dita-ot.github.io/wiki/Release-preparation
@@ -58,3 +58,4 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 [5]: https://github.com/dita-ot/docs/milestones
 [6]: https://github.com/dita-ot/docs/blob/develop/.travis.yml
 [7]: https://en.wikipedia.org/wiki/DITA_Open_Toolkit
+[8]: http://central.sonatype.org/pages/releasing-the-deployment.html
