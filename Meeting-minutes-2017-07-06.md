@@ -63,7 +63,7 @@ Our [GitHub Projects](https://github.com/dita-ot/docs/projects?sort=name) boards
 
 ### Discussion
 
-Continued discussion from the [May call](https://github.com/dita-ot/docs/wiki/Meeting-minutes-2017-05-04) regarding the idea of a pre-OT-Day docs sprint, meetup or hackathon-type event.
+Continued discussion from the [May call](https://github.com/dita-ot/docs/wiki/Meeting-minutes-2017-05-04) regarding the idea of a pre-OT-Day docs sprint, meetup or hackathon-type event on October 28 in Berlin.
 
 Kris is still enthusiastic about a docs sprint in the form of an indexing workshop, sees potential to get more people involved and encourages us to pursue the idea. Roger has tentative approval from a client for the use of their space, but needs to confirm before publicizing the event.
 
