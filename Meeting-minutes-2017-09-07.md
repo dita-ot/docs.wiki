@@ -101,7 +101,7 @@ They spent an afternoon whiteboarding and took a first pass at a new top-level s
 
 Shane will continue his earlier work-in-progress in a feature branch, so we can build the output and review for further discussion during our October call.
 
-To facilitate updates, separate map files should be used and the feature branch should be _(re-)_based on the tip of the `develop` branch to ensure recent changes are included.
+To facilitate updates, separate map files should be used and the feature branch should be _(re–)_ based on the tip of the `develop` branch to ensure recent changes are included.
 
 Once Shane has captured this snapshot, we'll discuss further, define next steps and figure out how to best allocate remaining tasks among the team members.
 
