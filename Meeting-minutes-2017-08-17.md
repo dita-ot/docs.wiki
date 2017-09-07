@@ -4,14 +4,20 @@
 
 ### Contents
 
+<!-- MarkdownTOC autolink="true" bracket="round" depth="3" -->
+
 - [Attendance](#attendance)
-- [OT project status updates ](#ot-project-status-updates)
+- [OT project status updates](#ot-project-status-updates)
 - [New issues since last call](#new-issues-since-last-call)
 - [Fixed issues since last call](#fixed-issues-since-last-call)
-- [Project planning board review ](#project-planning-board-review)
+- [Project planning board review](#project-planning-board-review)
 - [Discussion](#discussion)
+    - [Pre-OT-Day docs meetup](#pre-ot-day-docs-meetup)
+    - [Scope of changes for 3.0 docs](#scope-of-changes-for-30-docs)
+    - [Top-level structure for 3.0](#top-level-structure-for-30)
+    - [Indexing](#indexing)
 
-<!-- end toc -->
+<!-- /MarkdownTOC -->
 
 ### Attendance
 
