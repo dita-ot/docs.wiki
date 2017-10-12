@@ -10,10 +10,10 @@
 - [OT project status updates](#ot-project-status-updates)
 - [New issues since last call](#new-issues-since-last-call)
 - [Project planning board review](#project-planning-board-review)
-    - [Pending issues for next release](#pending-issues-for-next-release)
+  - [Pending issues for next release](#pending-issues-for-next-release)
 - [Discussion](#discussion)
-    - [Lightweight DITA status](#lightweight-dita-status)
-    - [August 26 IA Brainstorming Results](#august-26-ia-brainstorming-results)
+  - [Lightweight DITA status](#lightweight-dita-status)
+  - [August 26 IA Brainstorming Results](#august-26-ia-brainstorming-results)
 
 <!-- /MarkdownTOC -->
 
@@ -66,7 +66,7 @@ Kris reports that an OASIS committee note is currently in draft and scheduled fo
 
 #### August 26 IA Brainstorming Results
 
-Shane met with Misty Weaver to get a fresh perspective on [revising the top-level documentation structure][121] as planned in #[121][]. _(Kris had hoped to join them, but had to cancel at the last minute.)_
+Shane met with Misti Pinter to get a fresh perspective on [revising the top-level documentation structure][121] as planned in #[121][]. _(Kris had hoped to join them, but had to cancel at the last minute.)_
 
 They spent an afternoon whiteboarding and took a first pass at a new top-level structure geared toward orienting first-time users and guiding them to initial success. They came up with a basic outline _(shown below)_ that surfaces several previously-buried sections that are likely to be of interest to most users, including content on customizing HTML, PDF output & generated text, verifying output _("OK, it ran, now what?")_, troubleshooting and reference material.
 

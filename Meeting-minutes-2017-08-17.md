@@ -97,7 +97,7 @@ Kris adds that a better (more task-oriented) structure will also serve us, to he
 
 Shane: basic use case like creating a custom header is currently there, but somewhat hidden, better to promote & extend.
 
-Kris suggests meeting in person w/ Shane to brainstorm on top-level docs structure. Shane says he may be able to bring in a former colleague _(Misty Weaver?)_ to join in the discussion and get a fresh perspective.
+Kris suggests meeting in person w/ Shane to brainstorm on top-level docs structure. Shane says he may be able to bring in a former colleague (Misti Pinter) to join in the discussion and get a fresh perspective.
 
 Shane began drafting a revised structure back in April, will try to revisit that before next month's call:
 https://github.com/shaneataylor/docs/blob/121/userguide.ditamap.
