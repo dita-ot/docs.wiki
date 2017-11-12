@@ -1,6 +1,8 @@
 ## Contents
 
-* [Learning Git — Tutorials & Tools](#learning-git-tutorials-tools)
+<!-- MarkdownTOC autolink="true" bracket="round" depth="3" -->
+
+* [Learning Git — Tutorials & Tools](#learning-git-tutorials-tools)
     - [Books](#books)
     - [Tutorials](#tutorials)
     - [Desktop Applications](#desktop-applications)
@@ -11,12 +13,13 @@
     - [Commit often](#commit-often)
     - [Writing good commit messages](#writing-good-commit-messages)
         + [Conventions](#conventions)
+* [What to do when things go wrong](#what-to-do-when-things-go-wrong)
 
-<!-- end toc -->
+<!-- /MarkdownTOC -->
 
 [![Git cartoon by xkcd – http://xkcd.com/1597/][image-1]][1]
 
-## Learning Git — Tutorials & Tools
+## Learning Git — Tutorials & Tools
 
 There is a broad range of resources available online for learning Git and desktop applications that make it easy to work with Git without memorizing command-line syntax.
 
@@ -104,6 +107,10 @@ For details on the rationale behind these conventions, see “[How to Write a Gi
 
 <!-- PRs as conversation -->
 
+## What to do when things go wrong
+
+For instructions on how to recover from common errors, see [Git flight rules][16].
+
 [1]:    http://xkcd.com/1597/
 [2]:    http://git-scm.com/book/en/v2
 [3]:    https://try.github.io/
@@ -119,6 +126,7 @@ For details on the rationale behind these conventions, see “[How to Write a Gi
 [13]:   https://www.dzombak.com/blog/2015/10/Writing-good-commit-messages.html
 [14]:   http://chris.beams.io/posts/git-commit/
 [15]:   http://xkcd.com/1296/
+[16]:   https://github.com/k88hudson/git-flight-rules
 
 [image-1]:  http://imgs.xkcd.com/comics/git.png "If that doesn’t fix it, git.txt contains the phone number of a friend of mine who understands git. Just wait through a few minutes of ‘It’s really pretty simple, just think of branches as...’ and eventually you’ll learn the commands that will fix everything."
 [image-2]:  http://imgs.xkcd.com/comics/git_commit.png "Git commit"
