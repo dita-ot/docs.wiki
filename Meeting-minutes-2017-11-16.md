@@ -28,7 +28,7 @@
 The DITA-OT contributor call was held immediately prior to the docs call.
 Meeting minutes are available at <https://github.com/dita-ot/dita-ot/wiki/Meeting-minutes-2017-11-16>.
 
-* DITA-OT 3.0 was released on October 29 @ DITA-OT Day.
+* DITA-OT 3.0 was released on October 29 @ DITA-OT Day.  
   See <http://www.dita-ot.org/3.0/release-notes>.
 
 ### New issues since last call
