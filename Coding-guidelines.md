@@ -62,7 +62,7 @@ Use `<msgnum>`.
 
 ## Style guidelines
 
-Use the _IBM Style Guide_.
+Use US English and the _IBM Style Guide_.
 
 ## Information architecture
 
