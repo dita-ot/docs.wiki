@@ -48,9 +48,10 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 ## Post-Release Tasks
 
 1. Close [release milestone][5] and related [project][9].
-2. Remove remote release branch.
-3. Update [`.travis.yml`][6] to use the new DITA-OT version for CI builds.
-4. Update [Wikipedia page][7] with latest release info _(at least for major releases)_
+2. Move any remaining unresolved issues to new milestone/project.
+3. Remove remote release branch.
+4. Update [`.travis.yml`][6] to use the new DITA-OT version for CI builds.
+5. Update [Wikipedia page][7] with latest release info _(at least for major releases)_
 
 [1]: http://www.dita-ot.org/2.3/release-notes/
 [2]: https://github.com/dita-ot/dita-ot.github.io/wiki/Release-preparation
