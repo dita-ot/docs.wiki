@@ -1,5 +1,17 @@
 Please follow these guidelines when contributing changes to the [DITA Open Toolkit docs][1].
 
+- [Coding conventions](#coding-conventions)
+- [Terminology](#terminology)
+- [Tagging](#tagging)
+  - [DITA-OT parameters](#dita-ot-parameters)
+  - [Plug-ins](#plug-ins)
+  - [Ant targets](#ant-targets)
+  - [\(Pre\)processing modules/steps](#preprocessing-modulessteps)
+  - [DITA-OT error messages](#dita-ot-error-messages)
+- [Style guidelines](#style-guidelines)
+- [Information architecture](#information-architecture)
+  - [Indexing](#indexing)
+
 ## Coding conventions
 
 - **Use soft-tabs _(spaces)_ with a two-space indent.**  
