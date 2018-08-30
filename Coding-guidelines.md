@@ -15,7 +15,14 @@ Please follow these guidelines when contributing changes to the [DITA Open Toolk
 
 ## Terminology
 
-The abbreviation for DITA Open Toolkit is _“DITA-OT”_, not DITA OT.
+We consider “DITA Open Toolkit” a proper name, so we try to avoid the definite article:
+
+- We refer to the product as ~~the~~ “DITA Open Toolkit” where the full name is justified.
+- The same logic applies to the abbreviation: ~~the~~ “DITA-OT”.
+
+The abbreviation for DITA Open Toolkit is hyphenated: **DITA-OT**. ⚠️ _Don't write “DITA OT” (with a space)._
+
+To make text easier to read and avoid awkward repetitions of the full product name and/or abbreviation, we sometimes use generic references to “the toolkit” when the context is established.
 
 The options for the DITA-OT transformations are called _“parameters”_, not properties or arguments.
 
