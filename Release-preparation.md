@@ -3,14 +3,15 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 ## High-Level Process
 
 1.  Finalize docs content.
-2.  Use Git Flow to finish the release branch in the `docs` repo:
+2.  Use [Git Flow][9] to finish the release branch in the `docs` repo:
 
          git flow release finish RELEASE
 
     This performs the following steps automatically:
 
-    - merges the release branch back to `develop` & `master`
+    - merges the release branch back to `master`
     - tags the merge commit on the `master` branch
+    - merges the release tag into `develop`
 
 3.  Update the `docsrc` submodule pointer in the main `dita-ot` repo.
 4.  Use Git Flow to finish the release branch in the main `dita-ot` repo:
@@ -63,3 +64,4 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 [6]: https://github.com/dita-ot/docs/projects
 [7]: https://github.com/dita-ot/docs/blob/develop/.travis.yml
 [8]: https://en.wikipedia.org/wiki/DITA_Open_Toolkit
+[9]: https://github.com/petervanderdoes/gitflow-avh
