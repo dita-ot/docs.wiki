@@ -12,21 +12,20 @@ We welcome contributions to the DITA-OT documentation. Please review the [contri
 
 ## Related Resources
 
-For instructions on building the DITA Open Toolkit, see the project [ReadMe][8] file. 
+For instructions on building the DITA Open Toolkit, see the project [ReadMe][8] file.
 
 Issues for the DITA Open Toolkit and project website are tracked separately:
 
-* [DITA-OT issues][9]
-* [Website issues][10]
+- [DITA-OT issues][9]
+- [Website issues][10]
 
-
-[1]:	http://www.dita-ot.org/dev/
-[2]:	https://github.com/dita-ot/docs/wiki/coding-guidelines
-[3]:	https://github.com/dita-ot/docs/wiki/How-we-use-issues
-[4]:	https://github.com/dita-ot/docs/blob/develop/README.md
-[5]:	https://github.com/dita-ot/docs/issues
-[6]:	https://github.com/dita-ot/docs/issues/new
-[7]:	https://github.com/dita-ot/docs/blob/develop/CONTRIBUTING.md
-[8]:	https://github.com/dita-ot/dita-ot/blob/develop/README.markdown
-[9]:	https://github.com/dita-ot/dita-ot/issues
-[10]:	https://github.com/dita-ot/dita-ot.github.io/issues
+[1]: http://www.dita-ot.org/dev/
+[2]: https://github.com/dita-ot/docs/wiki/coding-guidelines
+[3]: https://github.com/dita-ot/docs/wiki/How-we-use-issues
+[4]: https://github.com/dita-ot/docs/blob/develop/README.md
+[5]: https://github.com/dita-ot/docs/issues
+[6]: https://github.com/dita-ot/docs/issues/new
+[7]: https://github.com/dita-ot/docs/blob/develop/CONTRIBUTING.md
+[8]: https://github.com/dita-ot/dita-ot/blob/develop/README.markdown
+[9]: https://github.com/dita-ot/dita-ot/issues
+[10]: https://github.com/dita-ot/dita-ot.github.io/issues
