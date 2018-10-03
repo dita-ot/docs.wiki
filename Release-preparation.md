@@ -26,7 +26,7 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
     ```
 
 6.  Update project website (see [Release preparation][2] in the project website wiki).
-7.  Publish to artifacts to [Sonatype][3].
+7.  Publish artifacts to [Sonatype][3].
 
 ## Docs Release Process
 
