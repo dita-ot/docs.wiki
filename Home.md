@@ -1,6 +1,6 @@
 # DITA Open Toolkit Docs Wiki
 
-This wiki provides information for contributors to the [DITA Open Toolkit documentation][1]. It includes pages on [coding guidelines][2], Git workflow and [using issues][3] to manage change requests.
+This wiki provides information for contributors to the [DITA Open Toolkit documentation][1]. It includes pages on [coding guidelines][2], [Git workflow][11] and [using issues][3] to manage change requests.
 
 For instructions on building the DITA-OT docs, see the [`docs` ReadMe][4] file.
 
@@ -29,3 +29,4 @@ Issues for the DITA Open Toolkit and project website are tracked separately:
 [8]: https://github.com/dita-ot/dita-ot/blob/develop/README.markdown
 [9]: https://github.com/dita-ot/dita-ot/issues
 [10]: https://github.com/dita-ot/dita-ot.github.io/issues
+[11]: https://github.com/dita-ot/docs/wiki/Git-workflow
