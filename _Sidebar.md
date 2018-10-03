@@ -1,4 +1,4 @@
-# DITA Open Toolkit Docs Wiki
+# DITA-OT Docs Wiki
 
 - [Home][1]
 - [Coding guidelines][2]
