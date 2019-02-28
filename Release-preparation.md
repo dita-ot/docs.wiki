@@ -21,8 +21,7 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 5.  Edit release on <https://github.com/dita-ot/dita-ot/releases>.
 
     ```markdown
-    For _Release Notes_, see [dita-ot.org/3.1/release-notes/]
-    (https://www.dita-ot.org/3.1/release-notes/).
+    For _Release Notes_, see [dita-ot.org/3.3/release-notes/](https://www.dita-ot.org/3.3/release-notes/).
     ```
 
 6.  Update project website (see [Release preparation][2] in the project website wiki).
@@ -39,14 +38,17 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 
     <!-- https://github.com/tj/git-extras/blob/master/Commands.md#git-summary -->
 
-         git summary 3.1..
+        git summary 3.3..
 
-4.  Run the `docs` build via the Gradle wrapper to generate/update the messages & parameters topics, HTML & PDF output:
+4.  Run the docs build via the Gradle wrapper to generate/update the messages & parameters topics, HTML & PDF output:
 
         ./gradlew
 
-5.  Run the `site.gradle` build in the docs repo, output to `dita-ot.github.io/dev`.
-    _(For more information, see [Building site output][5] in the project website wiki.)_
+5.  Run the `site` build task in the docs repo, output to `dita-ot.github.io/dev`.
+
+        ./gradlew site -PoutputDir=~/dita-ot.github.io/dev
+
+    _(For more information, see [Building site output][5] in the project website README.)_
 
 ## Post-Release Tasks
 
@@ -55,13 +57,13 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 3.  Remove remote release branch.
 4.  Update [`.travis.yml`][8] to use the new DITA-OT version for CI builds.
 5.  Update [Wikipedia page][9] with latest release info _(at least for major releases)_
-6.  Update the `dita-ot` [Homebrew formula][10] and [open a pull request][11]  in `homebrew-core`.
+6.  Update the `dita-ot` [Homebrew formula][10] and [open a pull request][11] in `homebrew-core`.
 
 [1]: https://github.com/petervanderdoes/gitflow-avh
 [2]: https://github.com/dita-ot/dita-ot.github.io/wiki/Release-preparation
 [3]: http://central.sonatype.org/pages/releasing-the-deployment.html
 [4]: https://github.com/dita-ot/dita-ot/blob/develop/build.gradle#L12
-[5]: https://github.com/dita-ot/dita-ot.github.io/wiki/Building-site-output
+[5]: https://github.com/dita-ot/dita-ot.github.io/blob/master/README.md#building-site-output
 [6]: https://github.com/dita-ot/docs/milestones
 [7]: https://github.com/dita-ot/docs/projects
 [8]: https://github.com/dita-ot/docs/blob/develop/.travis.yml
