@@ -36,9 +36,9 @@ The [Pro Git][2] book was one of the first, yet it’s been continually updated 
 
 For more detail, Atlassian provides a series of tutorials on version control. These are particularly helpful:
 
-* [Syncing][4] — explains how Git’s collaboration model differs from Subversion and introduces the commands used to synchronize changes between repositories and share branches with others
-* [Gitflow Workflow][5] — explains how branches are used in the Git Flow branching strategy as used in the DITA-OT project
-* [Forking Workflow][6] — walks through the process of sharing changes between private local repositories and the “central” codebase on GitHub.
+- [Syncing][4] — explains how Git’s collaboration model differs from Subversion and introduces the commands used to synchronize changes between repositories and share branches with others
+- [Gitflow Workflow][5] — explains how branches are used in the Git Flow branching strategy as used in the DITA-OT project
+- [Forking Workflow][6] — walks through the process of sharing changes between private local repositories and the “central” codebase on GitHub.
 
 ### Desktop Applications
 
@@ -59,7 +59,6 @@ Another highly recommended free client is [SourceTree][8] by Atlassian. It suppo
 #### Fork
 
 Billed as “a fast and friendly git client for Mac and Windows”, [Fork][10] has emerged as a viable replacement for SourceTree. Originally Mac-only, but now available for Windows too, with good Git Flow support, interactive rebasing options, and visual merge conflict resolution.
-
 
 ## Working with branches: Git Flow
 
@@ -125,23 +124,22 @@ For details on the rationale behind these conventions, see “[How to Write a Gi
 
 For instructions on how to recover from common errors, see [Git flight rules][17].
 
-[1]:    http://xkcd.com/1597/
-[2]:    http://git-scm.com/book/en/v2
-[3]:    https://try.github.io/
-[4]:    https://www.atlassian.com/git/tutorials/syncing
-[5]:    https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
-[6]:    https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow
-[7]:    https://desktop.github.com/
-[8]:    https://www.sourcetreeapp.com/
-[9]:    http://nvie.com/posts/a-successful-git-branching-model/
+[1]: http://xkcd.com/1597/
+[2]: http://git-scm.com/book/en/v2
+[3]: https://try.github.io/
+[4]: https://www.atlassian.com/git/tutorials/syncing
+[5]: https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+[6]: https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow
+[7]: https://desktop.github.com/
+[8]: https://www.sourcetreeapp.com/
+[9]: http://nvie.com/posts/a-successful-git-branching-model/
 [10]: https://fork.dev
-[11]:   https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
-[12]:   https://guides.github.com/activities/contributing-to-open-source/
-[13]:   https://git-scm.com/about/staging-area
-[14]:   https://www.dzombak.com/blog/2015/10/Writing-good-commit-messages.html
-[15]:   http://chris.beams.io/posts/git-commit/
-[16]:   http://xkcd.com/1296/
-[17]:   https://github.com/k88hudson/git-flight-rules
-
-[image-1]:  http://imgs.xkcd.com/comics/git.png "If that doesn’t fix it, git.txt contains the phone number of a friend of mine who understands git. Just wait through a few minutes of ‘It’s really pretty simple, just think of branches as...’ and eventually you’ll learn the commands that will fix everything."
-[image-2]:  http://imgs.xkcd.com/comics/git_commit.png "Git commit"
+[11]: https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+[12]: https://guides.github.com/activities/contributing-to-open-source/
+[13]: https://git-scm.com/about/staging-area
+[14]: https://www.dzombak.com/blog/2015/10/Writing-good-commit-messages.html
+[15]: http://chris.beams.io/posts/git-commit/
+[16]: http://xkcd.com/1296/
+[17]: https://github.com/k88hudson/git-flight-rules
+[image-1]: http://imgs.xkcd.com/comics/git.png "If that doesn’t fix it, git.txt contains the phone number of a friend of mine who understands git. Just wait through a few minutes of ‘It’s really pretty simple, just think of branches as...’ and eventually you’ll learn the commands that will fix everything."
+[image-2]: http://imgs.xkcd.com/comics/git_commit.png "Git commit"
