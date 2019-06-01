@@ -27,6 +27,6 @@ Issues for the DITA Open Toolkit and project website are tracked separately:
 [6]: https://github.com/dita-ot/docs/issues
 [7]: https://github.com/dita-ot/docs/issues/new
 [8]: https://github.com/dita-ot/docs/blob/develop/CONTRIBUTING.md
-[9]: https://github.com/dita-ot/dita-ot/blob/develop/README.markdown
+[9]: https://www.dita-ot.org/contributing
 [10]: https://github.com/dita-ot/dita-ot/issues
 [11]: https://github.com/dita-ot/dita-ot.github.io/issues
