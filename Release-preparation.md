@@ -62,7 +62,7 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 [1]: https://github.com/petervanderdoes/gitflow-avh
 [2]: https://github.com/dita-ot/dita-ot.github.io/wiki/Release-preparation
 [3]: http://central.sonatype.org/pages/releasing-the-deployment.html
-[4]: https://github.com/dita-ot/dita-ot/blob/develop/build.gradle#L12
+[4]: https://github.com/dita-ot/dita-ot/blob/develop/build.gradle#L17
 [5]: https://github.com/dita-ot/dita-ot.github.io/blob/master/README.md#building-site-output
 [6]: https://github.com/dita-ot/docs/milestones
 [7]: https://github.com/dita-ot/docs/projects
