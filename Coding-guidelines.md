@@ -120,7 +120,8 @@ the terms' usage. For more details, [Placement of `<indexterm>` affects findabil
    1. If yes, then put the `<indexterm>` below the `<title>`.
    1. If not, then place the `<indexterm>` in `<prolog>`.
 1. Is there a table or any list element?
-   1. If yes, the put the `<indexterm>` inline (unless the table or list is short -- fewer than five rows/items).
+   1. If yes, the put the `<indexterm>` inline  
+      _(unless the table or list is short — fewer than five rows/items)_.
    2. If not, then place the `<indexterm>` in `<prolog>`.
 1. Is the content in a warehouse topic of any sort?
    1. If yes, then put the `<indexterm>` inline in the warehouse topic.
