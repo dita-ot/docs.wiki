@@ -117,7 +117,7 @@ the terms' usage. For more details, [Placement of `<indexterm>` affects findabil
 <!-- A decision tree/flowchart would be helpful here. -->
 
 1. Is there a `<section>` in the topic?
-   1. If yes, then put the `<indexterm>` below the `<title>`. Note, however, output spacing may be affected. [#3042](https://github.com/dita-ot/dita-ot/issues/3042)
+   1. If yes, then put the `<indexterm>` below the `<title>`.
    1. If not, then place the `<indexterm>` in `<prolog>`.
 1. Is there a table or any list element?
    1. If yes, the put the `<indexterm>` inline (unless the table or list is short -- fewer than five rows/items).
