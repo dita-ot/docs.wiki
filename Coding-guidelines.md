@@ -91,6 +91,7 @@ This project uses the recommendations in "Chapter 10: Indexes" from _The IBM Sty
 Editors_. The recommendations and any deviations are summarized here.
 
 #### What to index
+
 When creating or editing content, consider indexing:
 
 1. Any titles (topic, table, section, etc.)
@@ -115,10 +116,10 @@ the terms' usage. For more details, [Placement of `<indexterm>` affects findabil
 
 <!-- A decision tree/flowchart would be helpful here. -->
 
-1. Is there a `<section>` in the topic? 
-   1. If yes, then put the `<indexterm>` below the `<title>`. Note, however, output spacing may be affected. [#3042](https://github.com/dita-ot/dita-ot/issues/3042)  
+1. Is there a `<section>` in the topic?
+   1. If yes, then put the `<indexterm>` below the `<title>`. Note, however, output spacing may be affected. [#3042](https://github.com/dita-ot/dita-ot/issues/3042)
    1. If not, then place the `<indexterm>` in `<prolog>`.
-1. Is there a table or any list element? 
+1. Is there a table or any list element?
    1. If yes, the put the `<indexterm>` inline (unless the table or list is short -- fewer than five rows/items).
    2. If not, then place the `<indexterm>` in `<prolog>`.
 1. Is the content in a warehouse topic of any sort?
@@ -127,7 +128,6 @@ the terms' usage. For more details, [Placement of `<indexterm>` affects findabil
 1. Is the content part of conref-push?
    1. If yes, then put the `<indexterm>` inline with the source content of the conref-push. Some conref-push for “empty” elements will now have `<indexterm>` as the sole push content.
    2. If not, then place the `<indexterm>` in `<prolog>`.
-
 
 #### Writing `<indexterm>` content
 
@@ -141,7 +141,9 @@ the terms' usage. For more details, [Placement of `<indexterm>` affects findabil
 1. Create nested entries for any item in the index with six or more locators.
 
 #### Placement of `<indexterm>` affects findability
+
 <!-- Placement is still under discussion and subject to change. -->
+
 The default recommendation for most DITA topics is to place `<indexterm>` in the `<prolog>`. This generally good advice can lead to a findability issue. If the `<indexterm>` is in the `<prolog>`, the locator page number will be for a page number where the `<title>` for that topic is found. For short topics this is usually not a problem, although it can be. For long topics that span two or more pages this is a problem. It is a problem because people will use the page number to turn or click to that page. Then they begin scanning the page looking for the term from the index. For long topics where the `<indexterm>` is in the prolog the term may be two or more pages away. Users should not need to understand how the index was created and generated to know that they might need to read the entire topic to find what they’re looking for. Compounding the issue is the use of `<section>` elements whose `<title>` element is styled such that one stops reading thinking it must be a new topic or that the section belongs to the `<title>` above. This is made even worse by topics with numerous sections. By not finding the term or concept on the page from the index the trust in the index is reduced. If this happens more than a couple of times the index will be deemed worthless and not used.
 
 Do not index container topics.
