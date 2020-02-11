@@ -76,7 +76,7 @@ Follow these guidelines to ensure your contribution meets our expectations and i
 
 ### Test before committing
 
-Before committing, run the docs `ant` build to ensure your changes build without errors.
+Before committing, [run the docs Gradle build][18] to ensure your changes build without errors.
 
 ### Commit related changes
 
@@ -141,5 +141,7 @@ For instructions on how to recover from common errors, see [Git flight rules][17
 [15]: http://chris.beams.io/posts/git-commit/
 [16]: http://xkcd.com/1296/
 [17]: https://github.com/k88hudson/git-flight-rules
+[18]: https://github.com/dita-ot/docs#building-the-documentation-output
+
 [image-1]: http://imgs.xkcd.com/comics/git.png "If that doesn’t fix it, git.txt contains the phone number of a friend of mine who understands git. Just wait through a few minutes of ‘It’s really pretty simple, just think of branches as...’ and eventually you’ll learn the commands that will fix everything."
 [image-2]: http://imgs.xkcd.com/comics/git_commit.png "Git commit"
