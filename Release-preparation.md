@@ -58,6 +58,7 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 4.  Update [`.travis.yml`][8] to use the new DITA-OT version for CI builds.
 5.  Update [Wikipedia page][9] with latest release info _(at least for major releases)_
 6.  Update the `dita-ot` [Homebrew formula][10] and [open a pull request][11] in `homebrew-core`.
+7.  Add release date to _Release Notes_ on `develop` branch.
 
 [1]: https://github.com/petervanderdoes/gitflow-avh
 [2]: https://github.com/dita-ot/dita-ot.github.io/wiki/Release-preparation
