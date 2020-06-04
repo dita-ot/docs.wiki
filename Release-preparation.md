@@ -21,7 +21,7 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 5.  Edit release on <https://github.com/dita-ot/dita-ot/releases>.
 
     ```markdown
-    For _Release Notes_, see [dita-ot.org/3.3/release-notes/](https://www.dita-ot.org/3.3/release-notes/).
+    For _Release Notes_, see [dita-ot.org/3.5/release-notes/#v3.5.1](https://www.dita-ot.org/3.5/release-notes/#v3.5.1).
     ```
 
 6.  Update project website (see [Release preparation][2] in the project website wiki).
