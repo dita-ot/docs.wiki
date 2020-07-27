@@ -8,6 +8,7 @@ Please follow these guidelines when contributing changes to the [DITA Open Toolk
   - [Ant targets](#ant-targets)
   - [\(Pre\)processing modules/steps](#preprocessing-modulessteps)
   - [DITA-OT error messages](#dita-ot-error-messages)
+  - [Multi-platform tabs](#multi-platform-tabs)
 - [Style guidelines](#style-guidelines)
 - [Information architecture](#information-architecture)
   - [Indexing](#indexing)
@@ -78,6 +79,14 @@ Use `<codeph>`.
 ### DITA-OT error messages
 
 Use `<msgnum>`.
+
+### Multi-platform tabs
+
+To enable multi-platform tabs in site output, use `multi-platform` class name in `@outputclass` attribute. The following cases are supported:
+
+* `<choicetable>` where `<chrow>` elements have `@platform` attribute. The contents of `<choption>` is ignored.
+* `<steps>` where `<step>` elements have `@platform` attribute.
+* `<codeblock>` with `syntax-bash` class name. Directory separators in nested `<filename>`, multi-line command delimiter, and prompt character are dynamically rewritten to match the platform.
 
 ## Style guidelines
 
