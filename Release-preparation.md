@@ -21,7 +21,7 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 5.  Edit release on <https://github.com/dita-ot/dita-ot/releases>.
 
     ```markdown
-    For _Release Notes_, see [dita-ot.org/3.5/release-notes/#v3.5.1](https://www.dita-ot.org/3.5/release-notes/#v3.5.1).
+    For _Release Notes_, see [dita-ot.org/3.5/release-notes/#v3.5.4](https://www.dita-ot.org/3.5/release-notes/#v3.5.4).
     ```
 
 6.  Update project website (see [Release preparation][2] in the project website wiki).
@@ -38,7 +38,7 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 
     <!-- https://github.com/tj/git-extras/blob/master/Commands.md#git-summary -->
 
-        git summary 3.3..
+        git summary 3.5.4..
 
 4.  Run the docs build via the Gradle wrapper to generate/update the messages & parameters topics, HTML & PDF output:
 
@@ -57,8 +57,10 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 3.  Remove remote release branch.
 4.  Update [`.travis.yml`][8] to use the new DITA-OT version for CI builds.
 5.  Update [Wikipedia page][9] with latest release info _(at least for major releases)_
-6.  Update the `dita-ot` [Homebrew formula][10] and [open a pull request][11] in `homebrew-core`.
-7.  Add release date to _Release Notes_ on `develop` branch.
+6.  Add release date to _Release Notes_ on `develop` branch.
+7.  Manually run the [GitHub Action][10] to update the `dita-ot` [Homebrew formula][11] and [open a pull request][12] in `homebrew-core`.
+
+    ![](images/dita-ot-bump-homebrew-formula-action.png)
 
 [1]: https://github.com/petervanderdoes/gitflow-avh
 [2]: https://github.com/dita-ot/dita-ot.github.io/wiki/Release-preparation
@@ -69,5 +71,6 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 [7]: https://github.com/dita-ot/docs/projects
 [8]: https://github.com/dita-ot/docs/blob/develop/.travis.yml
 [9]: https://en.wikipedia.org/wiki/DITA_Open_Toolkit
-[10]: https://formulae.brew.sh/formula/dita-ot
-[11]: https://docs.brew.sh/How-To-Open-a-Homebrew-Pull-Request
+[10]: https://github.com/dita-ot/dita-ot/actions?query=workflow%3A.github%2Fworkflows%2Fbump-homebrew-formula.yml
+[11]: https://formulae.brew.sh/formula/dita-ot
+[12]: https://github.com/Homebrew/homebrew-core/pulls?q=is%3Apr+dita-ot+is%3Aopen
