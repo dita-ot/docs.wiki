@@ -44,9 +44,9 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 
         ./gradlew
 
-5.  Run the `site` build task in the docs repo, output to `dita-ot.github.io/dev`.
+5.  Run the `site` build task in the docs repo, output to `dita-ot-website/dev`.
 
-        ./gradlew site -PoutputDir=~/dita-ot.github.io/dev
+        ./gradlew site -PoutputDir=~/dita-ot-website/dev
 
     _(For more information, see [Building site output][5] in the project website README.)_
 
@@ -63,10 +63,10 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
     ![](images/dita-ot-bump-homebrew-formula-action.png)
 
 [1]: https://github.com/petervanderdoes/gitflow-avh
-[2]: https://github.com/dita-ot/dita-ot.github.io/wiki/Release-preparation
+[2]: https://github.com/dita-ot/website/wiki/Release-preparation
 [3]: http://central.sonatype.org/pages/releasing-the-deployment.html
 [4]: https://github.com/dita-ot/dita-ot/blob/develop/build.gradle#L17
-[5]: https://github.com/dita-ot/dita-ot.github.io/blob/master/README.md#building-site-output
+[5]: https://github.com/dita-ot/website/blob/master/README.md#building-documentation-output
 [6]: https://github.com/dita-ot/docs/milestones
 [7]: https://github.com/dita-ot/docs/projects
 [8]: https://github.com/dita-ot/docs/blob/develop/.travis.yml
