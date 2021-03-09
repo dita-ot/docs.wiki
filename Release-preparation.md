@@ -34,6 +34,7 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
     (compare w/ [version][4] setting in dita-ot `build.gradle`):
     - `version` &
     - `release` keys
+    - version number in sample `Dockerfile`
 3.  Update the list of contributors for the target release based on `git-extras` output from `dita-ot` repo:
 
     <!-- https://github.com/tj/git-extras/blob/master/Commands.md#git-summary -->
