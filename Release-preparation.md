@@ -63,6 +63,8 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 
     ![](images/dita-ot-bump-homebrew-formula-action.png)
 
+8.  Increment the Docker image version in the [dita-ot-action/Dockerfile][13]
+
 [1]: https://github.com/petervanderdoes/gitflow-avh
 [2]: https://github.com/dita-ot/website/wiki/Release-preparation
 [3]: http://central.sonatype.org/pages/releasing-the-deployment.html
@@ -71,7 +73,9 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 [6]: https://github.com/dita-ot/docs/milestones
 [7]: https://github.com/dita-ot/docs/projects
 [8]: https://github.com/dita-ot/docs/blob/develop/.travis.yml
+
 [9]: https://en.wikipedia.org/wiki/DITA_Open_Toolkit
 [10]: https://github.com/dita-ot/dita-ot/actions?query=workflow%3A.github%2Fworkflows%2Fbump-homebrew-formula.yml
 [11]: https://formulae.brew.sh/formula/dita-ot
 [12]: https://github.com/Homebrew/homebrew-core/pulls?q=is%3Apr+dita-ot+is%3Aopen
+[13]: https://github.com/dita-ot/dita-ot-action/blob/master/Dockerfile#L6
