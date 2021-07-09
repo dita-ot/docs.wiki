@@ -112,13 +112,16 @@ To enable multi-platform tabs in site output, add the `multi-platform` class to 
 
 ## Style guidelines
 
-Use US English and the _IBM Style Guide_.
+Use US English and [_The IBM Style Guide: Conventions for Writers and Editors_][5].
+
+For additional recommendations on syntax and markup conventions, see  
+[_The DITA Style Guide: Best Practices for Authors_][6].
 
 ## Information architecture
 
 ### Indexing
 
-This project uses the recommendations in "Chapter 10: Indexes" from _The IBM Style Guide: Conventions for Writers and Editors_. The recommendations and any deviations are summarized here.
+This project uses the recommendations in "Chapter 10: Indexes" from _The IBM Style Guide_. The recommendations and any deviations are summarized here.
 
 #### What to index
 
@@ -183,3 +186,5 @@ Do not index container topics.
 [2]: http://www.oxygenxml.com/
 [3]: http://editorconfig.org/
 [4]: https://github.com/dita-ot/docs#installing-formatting-tools
+[5]: https://www.pearson.com/store/p/ibm-style-guide-the-conventions-for-writers-and-editors/P100001360354/9780132101301
+[6]: https://www.oxygenxml.com/dita/styleguide/webhelp-feedback/
