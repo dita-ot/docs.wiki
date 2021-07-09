@@ -1,6 +1,9 @@
 Please follow these guidelines when contributing changes to the [DITA Open Toolkit docs][1].
 
+<!-- MarkdownTOC -->
+
 - [Coding conventions](#coding-conventions)
+  - [Enforcing consistent formatting](#enforcing-consistent-formatting)
 - [Terminology](#terminology)
 - [Tagging](#tagging)
   - [DITA-OT parameters](#dita-ot-parameters)
@@ -12,6 +15,8 @@ Please follow these guidelines when contributing changes to the [DITA Open Toolk
 - [Style guidelines](#style-guidelines)
 - [Information architecture](#information-architecture)
   - [Indexing](#indexing)
+
+<!-- /MarkdownTOC -->
 
 ## Coding conventions
 
@@ -104,8 +109,7 @@ Use US English and the _IBM Style Guide_.
 
 ### Indexing
 
-This project uses the recommendations in "Chapter 10: Indexes" from _The IBM Style Guide: Conventions for Writers and
-Editors_. The recommendations and any deviations are summarized here.
+This project uses the recommendations in "Chapter 10: Indexes" from _The IBM Style Guide: Conventions for Writers and Editors_. The recommendations and any deviations are summarized here.
 
 #### What to index
 
