@@ -26,6 +26,8 @@ Please follow these guidelines when contributing changes to the [DITA Open Toolk
 
 **Note:** Most of these preferences are defined in the [oXygen][2] project file and an `.editorconfig` file, so if you use oXygen to edit the docs or a tool that supports the [EditorConfig][3] convention, your editor should do the right thing.
 
+We enforce these conventions with automated checks on pull requests, and provide [formatting tools][4] to apply these guidelines to the changes in each commit.
+
 ## Terminology
 
 We consider “DITA Open Toolkit” a proper name, so we try to avoid the definite article:
@@ -162,3 +164,4 @@ Do not index container topics.
 [1]: http://www.dita-ot.org/dev/
 [2]: http://www.oxygenxml.com/
 [3]: http://editorconfig.org/
+[4]: https://github.com/dita-ot/docs#installing-formatting-tools
