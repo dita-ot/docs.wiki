@@ -12,6 +12,7 @@ Please follow these guidelines when contributing changes to the [DITA Open Toolk
   - [\(Pre\)processing modules/steps](#preprocessing-modulessteps)
   - [DITA-OT error messages](#dita-ot-error-messages)
   - [Multi-platform tabs](#multi-platform-tabs)
+  - [Avoid unnecessary markup](#avoid-unnecessary-markup)
 - [Style guidelines](#style-guidelines)
 - [Information architecture](#information-architecture)
   - [Indexing](#indexing)
@@ -100,6 +101,14 @@ To enable multi-platform tabs in site output, add the `multi-platform` class to 
   Tabs will wrap the whole step sequence.
 - `<codeblock>` with the `syntax-bash` class.  
   Directory separators in nested `<filename>` elements, multi-line command delimiters, and prompt characters are dynamically rewritten to match the platform.
+
+### Avoid unnecessary markup
+
+- Don't litter the source files with generated IDs
+  - If your editor automatically generates ID values for elements, remove them before committing.
+  - If you need to link to an element, choose an ID value that reflects the contents.
+  This helps to keep code readable and makes links more understandable.
+- Avoid block elements within list items unless the item contains more than one idea
 
 ## Style guidelines
 
