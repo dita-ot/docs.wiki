@@ -85,11 +85,14 @@ Use `<msgnum>`.
 
 ### Multi-platform tabs
 
-To enable multi-platform tabs in site output, use `multi-platform` class name in `@outputclass` attribute. The following cases are supported:
+To enable multi-platform tabs in site output, add the `multi-platform` class to the `@outputclass` attribute value. The following cases are supported:
 
-*   `<choicetable>` where `<chrow>` elements have `@platform` attribute. The contents of `<choption>` is used as the tab text and `<chdesc>` as tab contents.
-*   `<steps>` where `<step>` elements have `@platform` attribute. Tabs will wrap the whole step sequence.
-*   `<codeblock>` with `syntax-bash` class name. Directory separators in nested `<filename>`, multi-line command delimiter, and prompt character are dynamically rewritten to match the platform.
+- `<choicetable>` where `<chrow>` elements have the `@platform` attribute.  
+  The contents of the `<choption>` element is used as the tab text and `<chdesc>` as tab contents.
+- `<steps>` where `<step>` elements have the `@platform` attribute.  
+  Tabs will wrap the whole step sequence.
+- `<codeblock>` with the `syntax-bash` class.  
+  Directory separators in nested `<filename>` elements, multi-line command delimiters, and prompt characters are dynamically rewritten to match the platform.
 
 ## Style guidelines
 
