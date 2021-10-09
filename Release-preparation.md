@@ -56,14 +56,19 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 1.  Close [release milestone][6] and related [project][7].
 2.  Move any remaining unresolved issues to new milestone/project.
 3.  Remove remote release branch.
-4.  Update [`.travis.yml`][8] to use the new DITA-OT version for CI builds.
+4.  Update the YAML configuration files to use the new DITA-OT version for CI builds:
+    - [`.travis.yml`][8]
+    - [`.github/workflows/preview.yml`][14]
+    - [`.github/workflows/deploy.yml`][15]
 5.  Update [Wikipedia page][9] with latest release info _(at least for major releases)_
 6.  Add release date to _Release Notes_ on `develop` branch.
 7.  Manually run the [GitHub Action][10] to update the `dita-ot` [Homebrew formula][11] and [open a pull request][12] in `homebrew-core`.
 
     ![](images/dita-ot-bump-homebrew-formula-action.png)
 
-8.  Increment the Docker image version in the [dita-ot-action/Dockerfile][13]
+8.  Increment the Docker image versions:
+    - [dita-ot-action/Dockerfile][13]
+    - [`samples/docker/Dockerfile`][16]
 
 [1]: https://github.com/petervanderdoes/gitflow-avh
 [2]: https://github.com/dita-ot/website/wiki/Release-preparation
@@ -72,10 +77,12 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 [5]: https://github.com/dita-ot/website/blob/master/README.md#building-documentation-output
 [6]: https://github.com/dita-ot/docs/milestones
 [7]: https://github.com/dita-ot/docs/projects
-[8]: https://github.com/dita-ot/docs/blob/develop/.travis.yml
-
+[8]: https://github.com/dita-ot/docs/blob/develop/.travis.yml#L7
+[14]: https://github.com/dita-ot/docs/blob/develop/.github/workflows/preview.yml#L15
+[15]: https://github.com/dita-ot/docs/blob/feature/remove-travis/.github/workflows/deploy.yml#L16
 [9]: https://en.wikipedia.org/wiki/DITA_Open_Toolkit
 [10]: https://github.com/dita-ot/dita-ot/actions?query=workflow%3A.github%2Fworkflows%2Fbump-homebrew-formula.yml
 [11]: https://formulae.brew.sh/formula/dita-ot
 [12]: https://github.com/Homebrew/homebrew-core/pulls?q=is%3Apr+dita-ot+is%3Aopen
 [13]: https://github.com/dita-ot/dita-ot-action/blob/master/Dockerfile#L6
+[16]: https://github.com/dita-ot/docs/blob/develop/samples/docker/Dockerfile#L2
