@@ -58,6 +58,8 @@ DITA-OT output formats are called _“transformation types”_. Avoid abbreviati
 
 > The `<transtype>` element defines an output format _(transformation type)_.
 
+The documentation hyphenates "plug-ins" except when referring to the `<plugin>` element or otherwise mirroring a non-hyphenated spelling, such as "Plugins" in the the DITA-OT website menu.
+
 ## Tagging
 
 ### DITA-OT parameters
