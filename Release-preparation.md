@@ -34,7 +34,7 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
     (compare w/ [version][4] setting in dita-ot `build.gradle`):
     - `version` &
     - `release` keys
-    - version number in [`samples/docker/Dockerfile`][15]
+    - version number in [`samples/docker/Dockerfile`][5]
 3.  Update the list of contributors for the target release based on `git-extras` output from `dita-ot` repo:
 
     <!-- https://github.com/tj/git-extras/blob/master/Commands.md#git-summary -->
@@ -49,34 +49,32 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 
         ./gradlew site -PoutputDir=~/dita-ot-website/dev
 
-    _(For more information, see [Building site output][5] in the project website README.)_
+    _(For more information, see [Building site output][6] in the project website README.)_
 
 ## Post-Release Tasks
 
-1.  Close [release milestone][6] and related [project][7].
+1.  Close [release milestone][7] and related [project][8].
 2.  Move any remaining unresolved issues to new milestone/project.
 3.  Remove remote release branch.
-4.  Update [Wikipedia page][11] with latest release info _(at least for major releases)_
+4.  Update [Wikipedia page][9] with latest release info _(at least for major releases)_
 5.  Add release date to _Release Notes_ on `develop` branch.
-6.  Manually run the [GitHub Action][12] to update the `dita-ot` [Homebrew formula][13] and [open a pull request][14] in `homebrew-core`.
+6.  Manually run the [GitHub Action][10] to update the `dita-ot` [Homebrew formula][11] and [open a pull request][12] in `homebrew-core`.
 
     ![](images/dita-ot-bump-homebrew-formula-action.png)
 
 7.  Increment the Docker image version in the GitHub Action:
-    - [dita-ot-action/Dockerfile][16]
+    - [dita-ot-action/Dockerfile][13]
 
 [1]: https://github.com/petervanderdoes/gitflow-avh
 [2]: https://github.com/dita-ot/website/wiki/Release-preparation
 [3]: http://central.sonatype.org/pages/releasing-the-deployment.html
 [4]: https://github.com/dita-ot/dita-ot/blob/develop/build.gradle#L17
-[5]: https://github.com/dita-ot/website/blob/master/README.md#building-documentation-output
-[6]: https://github.com/dita-ot/docs/milestones
-[7]: https://github.com/dita-ot/docs/projects
-[8]: https://github.com/dita-ot/docs/blob/feature/remove-travis/.github/workflows/deploy.yml#L16
-[9]: https://github.com/dita-ot/docs/blob/develop/.github/workflows/preview.yml#L15
-[11]: https://en.wikipedia.org/wiki/DITA_Open_Toolkit
-[12]: https://github.com/dita-ot/dita-ot/actions?query=workflow%3A.github%2Fworkflows%2Fbump-homebrew-formula.yml
-[13]: https://formulae.brew.sh/formula/dita-ot
-[14]: https://github.com/Homebrew/homebrew-core/pulls?q=is%3Apr+dita-ot+is%3Aopen
-[15]: https://github.com/dita-ot/docs/blob/develop/samples/docker/Dockerfile#L2
-[16]: https://github.com/dita-ot/dita-ot-action/blob/master/Dockerfile#L6
+[5]: https://github.com/dita-ot/docs/blob/develop/samples/docker/Dockerfile#L2
+[6]: https://github.com/dita-ot/website/blob/master/README.md#building-documentation-output
+[7]: https://github.com/dita-ot/docs/milestones
+[8]: https://github.com/dita-ot/docs/projects
+[9]: https://en.wikipedia.org/wiki/DITA_Open_Toolkit
+[10]: https://github.com/dita-ot/dita-ot/actions?query=workflow%3A.github%2Fworkflows%2Fbump-homebrew-formula.yml
+[11]: https://formulae.brew.sh/formula/dita-ot
+[12]: https://github.com/Homebrew/homebrew-core/pulls?q=is%3Apr+dita-ot+is%3Aopen
+[13]: https://github.com/dita-ot/dita-ot-action/blob/master/Dockerfile#L6
