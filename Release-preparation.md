@@ -21,7 +21,7 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 5.  Edit release on <https://github.com/dita-ot/dita-ot/releases>.
 
     ```markdown
-    For _Release Notes_, see [dita-ot.org/3.5/release-notes/#v3.5.4](https://www.dita-ot.org/3.5/release-notes/#v3.5.4).
+    For _Release Notes_, see [dita-ot.org/3.7/release-notes/#v3.7](https://www.dita-ot.org/3.7/release-notes/#v3.7).
     ```
 
 6.  Update project website (see [Release preparation][2] in the project website wiki).
@@ -34,12 +34,12 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
     (compare w/ [version][4] setting in dita-ot `build.gradle`):
     - `version` &
     - `release` keys
-    - version number in sample `Dockerfile`
+    - version number in [`samples/docker/Dockerfile`][15]
 3.  Update the list of contributors for the target release based on `git-extras` output from `dita-ot` repo:
 
     <!-- https://github.com/tj/git-extras/blob/master/Commands.md#git-summary -->
 
-        git summary 3.5.4..
+        git summary 3.7..
 
 4.  Run the docs build via the Gradle wrapper to generate/update the messages & parameters topics, HTML & PDF output:
 
@@ -56,18 +56,13 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 1.  Close [release milestone][6] and related [project][7].
 2.  Move any remaining unresolved issues to new milestone/project.
 3.  Remove remote release branch.
-4.  Update the YAML configuration files to use the new DITA-OT version for CI builds:
-    - [`.github/workflows/deploy.yml`][8]
-    - [`.github/workflows/preview.yml`][9]
-    - [`.travis.yml`][10]
-5.  Update [Wikipedia page][11] with latest release info _(at least for major releases)_
-6.  Add release date to _Release Notes_ on `develop` branch.
-7.  Manually run the [GitHub Action][12] to update the `dita-ot` [Homebrew formula][13] and [open a pull request][14] in `homebrew-core`.
+4.  Update [Wikipedia page][11] with latest release info _(at least for major releases)_
+5.  Add release date to _Release Notes_ on `develop` branch.
+6.  Manually run the [GitHub Action][12] to update the `dita-ot` [Homebrew formula][13] and [open a pull request][14] in `homebrew-core`.
 
     ![](images/dita-ot-bump-homebrew-formula-action.png)
 
-8.  Increment the Docker image versions:
-    - [`samples/docker/Dockerfile`][15]
+7.  Increment the Docker image version in the GitHub Action:
     - [dita-ot-action/Dockerfile][16]
 
 [1]: https://github.com/petervanderdoes/gitflow-avh
@@ -79,7 +74,6 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 [7]: https://github.com/dita-ot/docs/projects
 [8]: https://github.com/dita-ot/docs/blob/feature/remove-travis/.github/workflows/deploy.yml#L16
 [9]: https://github.com/dita-ot/docs/blob/develop/.github/workflows/preview.yml#L15
-[10]: https://github.com/dita-ot/docs/blob/develop/.travis.yml#L7
 [11]: https://en.wikipedia.org/wiki/DITA_Open_Toolkit
 [12]: https://github.com/dita-ot/dita-ot/actions?query=workflow%3A.github%2Fworkflows%2Fbump-homebrew-formula.yml
 [13]: https://formulae.brew.sh/formula/dita-ot
