@@ -62,8 +62,12 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 
     ![](images/dita-ot-bump-homebrew-formula-action.png)
 
-7.  Increment the Docker image version in the GitHub Action:
-    - [dita-ot-action/Dockerfile][13]
+7.  Manually run the [GitHub Action][13] to generate the website release PR.
+
+    ![](images/dita-ot-docs-actions-workflows-release.png)
+
+8.  Increment the Docker image version in the GitHub Action:
+    - [dita-ot-action/Dockerfile][14]
 
 [1]: https://github.com/petervanderdoes/gitflow-avh
 [2]: https://github.com/dita-ot/website/wiki/Release-preparation
@@ -74,7 +78,8 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 [7]: https://github.com/dita-ot/docs/milestones
 [8]: https://github.com/dita-ot/docs/projects
 [9]: https://en.wikipedia.org/wiki/DITA_Open_Toolkit
-[10]: https://github.com/dita-ot/dita-ot/actions?query=workflow%3A.github%2Fworkflows%2Fbump-homebrew-formula.yml
+[10]: https://github.com/dita-ot/dita-ot/actions/workflows/bump-homebrew-formula.yml
 [11]: https://formulae.brew.sh/formula/dita-ot
 [12]: https://github.com/Homebrew/homebrew-core/pulls?q=is%3Apr+dita-ot+is%3Aopen
-[13]: https://github.com/dita-ot/dita-ot-action/blob/master/Dockerfile#L6
+[13]: https://github.com/dita-ot/docs/actions/workflows/release.yml
+[14]: https://github.com/dita-ot/dita-ot-action/blob/master/Dockerfile#L6
