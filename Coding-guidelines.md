@@ -93,6 +93,8 @@ Use `<codeph>`.
 
 Use `<msgnum>`.
 
+Use only ASCII characters in error message copy because consoles displaying log messages may not support full Unicode.
+
 ### Multi-platform tabs
 
 To enable multi-platform tabs in site output, add the `multi-platform` class to the `@outputclass` attribute value. The following cases are supported:
