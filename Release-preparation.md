@@ -55,7 +55,8 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 
 1.  Close [release milestone][7] and related [project][8].
 2.  Move any remaining unresolved issues to new milestone/project.
-3.  Remove remote release branch.
+3.  Remove remote release branch.\
+    ⚠️ _This will close any remaining PRs that target the branch — consider rebasing on `develop`._
 4.  Update [Wikipedia page][9] with latest release info _(at least for major releases)_
 5.  Add release date to _Release Notes_ on `develop` branch.
 6.  Manually run the [GitHub Action][10] to update the `dita-ot` [Homebrew formula][11] and [open a pull request][12] in `homebrew-core`.
