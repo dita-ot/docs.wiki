@@ -67,8 +67,14 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 
     ![](images/dita-ot-docs-actions-workflows-release.png)
 
-8.  Increment the Docker image version in the GitHub Action:
+8.  ~~Increment the Docker image version in the GitHub Action~~:
     - [dita-ot-action/Dockerfile][14]
+
+    > **Note**
+    >
+    > This should now be performed automatically via GitHub Actions
+
+9.  Announce the new release via [GitHub Discussions][15].
 
 [1]: https://github.com/petervanderdoes/gitflow-avh
 [2]: https://github.com/dita-ot/website/wiki/Release-preparation
@@ -84,3 +90,4 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 [12]: https://github.com/Homebrew/homebrew-core/pulls?q=is%3Apr+dita-ot+is%3Aopen
 [13]: https://github.com/dita-ot/docs/actions/workflows/release.yml
 [14]: https://github.com/dita-ot/dita-ot-action/blob/master/Dockerfile#L6
+[15]: https://github.com/orgs/dita-ot/discussions/categories/announcements
