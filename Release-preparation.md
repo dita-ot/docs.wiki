@@ -59,11 +59,11 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
     ⚠️ _This will close any remaining PRs that target the branch — consider rebasing on `develop`._
 4.  Update [Wikipedia page][9] with latest release info _(at least for major releases)_
 5.  Add release date to _Release Notes_ on `develop` branch.
-6.  Manually run the [GitHub Action][10] to update the `dita-ot` [Homebrew formula][11] and [open a pull request][12] in `homebrew-core`.
+6.  ~~Manually run the [GitHub Action][10] to update the `dita-ot` [Homebrew formula][11] and [open a pull request][12] in `homebrew-core`.~~
 
     ![](images/dita-ot-bump-homebrew-formula-action.png)
 
-7.  Manually run the [GitHub Action][13] to generate the website release PR.
+7.  ~~Manually run the [GitHub Action][13] to generate the website release PR.~~
 
     ![](images/dita-ot-docs-actions-workflows-release.png)
 
@@ -72,7 +72,7 @@ Checklist of steps to follow when preparing a new release of the DITA-OT documen
 
     > **Note**
     >
-    > This should now be performed automatically via GitHub Actions
+    > These steps should now be performed automatically via GitHub Actions
 
 9.  Announce the new release via [GitHub Discussions][15].
 
